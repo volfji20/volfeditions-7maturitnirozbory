@@ -1,0 +1,1690 @@
+# Díla k rozboru. Každé odkazuje na autora, kontext, směr a žánr; z nich se skládají sdílené kapitoly.
+#
+# forma: "verš", "próza", "verš i próza" (rozhoduje o kapitole Veršová výstavba).
+# zdroj: odkud je text díla pro citace a ukázky:
+#   "wikizdroje:<název stránky>"  volné české dílo z cs.wikisource.org
+#   "preklad:<id knihy>"           vlastní překlad Volf Editions z ../2.5-preklad/vystup/cs/knihy
+#   bez zdroje                     dílo chráněné autorským právem: rozbor bez doslovných ukázek
+# wiki: článek na české Wikipedii k ověření faktů, když se nenajde podle názvu.
+
+# ---------- Starověk a středověk ----------
+
+[epos-o-gilgamesovi]
+nazev = "Epos o Gilgamešovi"
+autor = "anonym-gilgames"
+rok = "zapsán asi ve 2. tisíciletí př. n. l."
+druh = "epika"
+zanr = "epos"
+forma = "verš"
+smer = "orient-lit"
+kontext = "starovek-orient"
+zdroj = "preklad:0903-anonymous-the-epic-of-gilgamish"
+
+[ilias]
+nazev = "Ílias"
+autor = "homer"
+rok = "8. století př. n. l."
+druh = "epika"
+zanr = "epos"
+forma = "verš"
+smer = "antika-lit"
+kontext = "antika"
+zdroj = "preklad:0008-homer-ιλιας"
+wiki = "Ílias"
+
+[odysseia]
+nazev = "Odysseia"
+autor = "homer"
+rok = "8. století př. n. l."
+druh = "epika"
+zanr = "epos"
+forma = "verš"
+smer = "antika-lit"
+kontext = "antika"
+zdroj = "preklad:0007-homer-οδυσσεια"
+
+[kral-oidipus]
+nazev = "Král Oidipus"
+autor = "sofokles"
+rok = "asi 429 př. n. l."
+druh = "drama"
+zanr = "tragedie"
+forma = "verš"
+smer = "antika-lit"
+kontext = "antika"
+zdroj = "preklad:0015-sophocles-οιδιπους-τυραννος"
+
+[antigona]
+nazev = "Antigona"
+autor = "sofokles"
+rok = "asi 441 př. n. l."
+druh = "drama"
+zanr = "tragedie"
+forma = "verš"
+smer = "antika-lit"
+kontext = "antika"
+zdroj = "preklad:0030-sophocles-αντιγονη"
+
+[bozska-komedie]
+nazev = "Božská komedie"
+autor = "dante"
+rok = "asi 1307–1321"
+druh = "epika"
+zanr = "epos"
+forma = "verš"
+smer = "stredoveka-lit"
+kontext = "stredovek-evropa"
+zdroj = "preklad:0273-alighieri-la-divina-commedia"
+
+# ---------- Renesance, baroko, klasicismus, osvícenství ----------
+
+[dekameron]
+nazev = "Dekameron"
+autor = "boccaccio"
+rok = "1348–1353"
+druh = "epika"
+zanr = "povidky"
+forma = "próza"
+smer = "renesance-lit"
+kontext = "renesance"
+zdroj = "preklad:0002-boccaccio-il-decameron"
+
+[romeo-a-julie]
+nazev = "Romeo a Julie"
+autor = "shakespeare"
+rok = "asi 1595, vydáno 1597"
+druh = "drama"
+zanr = "tragedie"
+forma = "verš i próza"
+smer = "renesance-lit"
+kontext = "renesance"
+zdroj = "preklad:0176-shakespeare-romeo-and-juliet"
+
+[hamlet]
+nazev = "Hamlet"
+autor = "shakespeare"
+rok = "asi 1600–1601, vydáno 1603"
+druh = "drama"
+zanr = "tragedie"
+forma = "verš i próza"
+smer = "renesance-lit"
+kontext = "renesance"
+zdroj = "preklad:0084-shakespeare-the-tragedy-of-hamlet-prince-of-denmark"
+wiki = "Hamlet"
+
+[macbeth]
+nazev = "Macbeth"
+autor = "shakespeare"
+rok = "asi 1606"
+druh = "drama"
+zanr = "tragedie"
+forma = "verš i próza"
+smer = "renesance-lit"
+kontext = "renesance"
+zdroj = "preklad:0006-shakespeare-macbeth"
+
+[othello]
+nazev = "Othello"
+autor = "shakespeare"
+rok = "asi 1603–1604"
+druh = "drama"
+zanr = "tragedie"
+forma = "verš i próza"
+smer = "renesance-lit"
+kontext = "renesance"
+zdroj = "preklad:0062-shakespeare-the-tragedy-of-othello-the-moor-of-venice"
+
+[don-quijote]
+nazev = "Důmyslný rytíř Don Quijote de la Mancha"
+autor = "cervantes"
+rok = "1605 a 1615"
+druh = "epika"
+zanr = "roman"
+forma = "próza"
+smer = "renesance-lit"
+kontext = "renesance"
+zdroj = "preklad:0201-cervantes-don-quijote-de-la-mancha"
+
+[labyrint-sveta]
+nazev = "Labyrint světa a ráj srdce"
+autor = "komensky"
+rok = "napsáno 1623, vydáno 1631"
+druh = "epika"
+zanr = "roman"
+forma = "próza"
+smer = "baroko-lit"
+kontext = "baroko-17"
+zdroj = "wikizdroje:Labyrint světa a ráj srdce"
+
+[lakomec]
+nazev = "Lakomec"
+autor = "moliere"
+rok = "1668"
+druh = "drama"
+zanr = "komedie"
+forma = "próza"
+smer = "klasicismus"
+kontext = "osvicenstvi"
+zdroj = "preklad:0095-moliere-l-avare"
+
+[tartuffe]
+nazev = "Tartuffe"
+autor = "moliere"
+rok = "1664, definitivní verze 1669"
+druh = "drama"
+zanr = "komedie"
+forma = "verš"
+smer = "klasicismus"
+kontext = "osvicenstvi"
+zdroj = "preklad:0011-moliere-le-tartuffe-ou-l-imposteur"
+
+[robinson-crusoe]
+nazev = "Robinson Crusoe"
+autor = "defoe"
+rok = "1719"
+druh = "epika"
+zanr = "roman"
+forma = "próza"
+smer = "osvicenstvi-lit"
+kontext = "osvicenstvi"
+zdroj = "preklad:0111-defoe-the-life-and-strange-surprizing-adventures-of-robinson-cruso"
+
+[gulliverovy-cesty]
+nazev = "Gulliverovy cesty"
+autor = "swift"
+rok = "1726"
+druh = "epika"
+zanr = "roman"
+forma = "próza"
+smer = "osvicenstvi-lit"
+kontext = "osvicenstvi"
+zdroj = "preklad:0074-swift-travels-into-several-remote-nations-of-the-world-in-four-par"
+
+[candide]
+nazev = "Candide aneb Optimismus"
+autor = "voltaire"
+rok = "1759"
+druh = "epika"
+zanr = "novela"
+forma = "próza"
+smer = "osvicenstvi-lit"
+kontext = "osvicenstvi"
+zdroj = "preklad:0082-voltaire-candide-ou-l-optimisme"
+
+[utrpeni-mladeho-werthera]
+nazev = "Utrpení mladého Werthera"
+autor = "goethe"
+rok = "1774"
+druh = "epika"
+zanr = "roman"
+forma = "próza"
+smer = "preromantismus"
+kontext = "osvicenstvi"
+zdroj = "preklad:0131-goethe-die-leiden-des-jungen-werthers"
+
+[faust]
+nazev = "Faust"
+autor = "goethe"
+rok = "1. díl 1808, 2. díl 1832"
+druh = "drama"
+zanr = "tragedie"
+forma = "verš"
+smer = "preromantismus"
+kontext = "evropa-1789-1848"
+zdroj = "preklad:0272-goethe-faust"
+
+# ---------- 19. století: svět ----------
+
+[pycha-a-predsudek]
+nazev = "Pýcha a předsudek"
+autor = "austen"
+rok = "1813"
+druh = "epika"
+zanr = "roman"
+forma = "próza"
+smer = "realismus-svet"
+kontext = "evropa-1789-1848"
+zdroj = "preklad:0088-austen-pride-and-prejudice"
+
+[ivanhoe]
+nazev = "Ivanhoe"
+autor = "scott"
+rok = "1819"
+druh = "epika"
+zanr = "roman"
+forma = "próza"
+smer = "romantismus-svet"
+kontext = "evropa-1789-1848"
+zdroj = "preklad:0197-scott-ivanhoe"
+
+[frankenstein]
+nazev = "Frankenstein"
+autor = "shelley-mary"
+rok = "1818"
+druh = "epika"
+zanr = "roman"
+forma = "próza"
+smer = "romantismus-svet"
+kontext = "evropa-1789-1848"
+zdroj = "preklad:0158-shelley-frankenstein"
+
+[chram-matky-bozi]
+nazev = "Chrám Matky Boží v Paříži"
+autor = "hugo"
+rok = "1831"
+druh = "epika"
+zanr = "roman"
+forma = "próza"
+smer = "romantismus-svet"
+kontext = "evropa-1789-1848"
+zdroj = "preklad:0055-hugo-notre-dame-de-paris"
+
+[bidnici]
+nazev = "Bídníci"
+autor = "hugo"
+rok = "1862"
+druh = "epika"
+zanr = "roman"
+forma = "próza"
+smer = "romantismus-svet"
+kontext = "evropa-1848-1914"
+zdroj = "preklad:0065-hugo-les-miserables"
+
+[tri-musketyri]
+nazev = "Tři mušketýři"
+autor = "dumas"
+rok = "1844"
+druh = "epika"
+zanr = "roman"
+forma = "próza"
+smer = "romantismus-svet"
+kontext = "evropa-1789-1848"
+zdroj = "preklad:0171-dumas-les-trois-mousquetaires"
+
+[evzen-onegin]
+nazev = "Evžen Oněgin"
+autor = "puskin"
+rok = "1833"
+druh = "epika"
+zanr = "roman"
+forma = "verš"
+smer = "romantismus-svet"
+kontext = "rusko-19"
+zdroj = "preklad:0004-pushkin-евгеніи-онѣгинъ"
+
+[hrdina-nasi-doby]
+nazev = "Hrdina naší doby"
+autor = "lermontov"
+rok = "1840"
+druh = "epika"
+zanr = "roman"
+forma = "próza"
+smer = "romantismus-svet"
+kontext = "rusko-19"
+zdroj = "preklad:0216-lermontov-герои-нашего-времени"
+
+[havran]
+nazev = "Havran"
+autor = "poe"
+rok = "1845"
+druh = "lyrickoepický"
+zanr = "poema"
+forma = "verš"
+smer = "romantismus-svet"
+kontext = "evropa-1789-1848"
+zdroj = "preklad:0138-poe-the-raven"
+
+[na-vetrne-hurce]
+nazev = "Na Větrné hůrce"
+autor = "bronte-emily"
+rok = "1847"
+druh = "epika"
+zanr = "roman"
+forma = "próza"
+smer = "romantismus-svet"
+kontext = "evropa-1789-1848"
+zdroj = "preklad:0045-bronte-wuthering-heights"
+
+[cerveny-a-cerny]
+nazev = "Červený a černý"
+autor = "stendhal"
+rok = "1830"
+druh = "epika"
+zanr = "roman"
+forma = "próza"
+smer = "realismus-svet"
+kontext = "evropa-1789-1848"
+zdroj = "preklad:0183-stendhal-le-rouge-et-le-noir"
+
+[otec-goriot]
+nazev = "Otec Goriot"
+autor = "balzac"
+rok = "1835"
+druh = "epika"
+zanr = "roman"
+forma = "próza"
+smer = "realismus-svet"
+kontext = "evropa-1789-1848"
+zdroj = "preklad:0023-balzac-le-papa-goriot"
+
+[revizor]
+nazev = "Revizor"
+autor = "gogol"
+rok = "1836"
+druh = "drama"
+zanr = "komedie"
+forma = "próza"
+smer = "ruska-lit-19"
+kontext = "rusko-19"
+zdroj = "preklad:0002-gogol-ревизоръ"
+
+[plast]
+nazev = "Plášť"
+autor = "gogol"
+rok = "1842"
+druh = "epika"
+zanr = "povidky"
+forma = "próza"
+smer = "ruska-lit-19"
+kontext = "rusko-19"
+zdroj = "preklad:0371-gogol-шинель"
+
+[oliver-twist]
+nazev = "Oliver Twist"
+autor = "dickens"
+rok = "1837–1839"
+druh = "epika"
+zanr = "roman"
+forma = "próza"
+smer = "realismus-svet"
+kontext = "evropa-1789-1848"
+zdroj = "preklad:0134-dickens-oliver-twist"
+
+[vanocni-koleda]
+nazev = "Vánoční koleda"
+autor = "dickens"
+rok = "1843"
+druh = "epika"
+zanr = "novela"
+forma = "próza"
+smer = "realismus-svet"
+kontext = "evropa-1789-1848"
+zdroj = "preklad:0008-dickens-a-christmas-carol"
+
+[pani-bovaryova]
+nazev = "Paní Bovaryová"
+autor = "flaubert"
+rok = "1857"
+druh = "epika"
+zanr = "roman"
+forma = "próza"
+smer = "realismus-svet"
+kontext = "evropa-1848-1914"
+zdroj = "preklad:0112-flaubert-madame-bovary"
+
+[zlocin-a-trest]
+nazev = "Zločin a trest"
+autor = "dostojevskij"
+rok = "1866"
+druh = "epika"
+zanr = "roman"
+forma = "próza"
+smer = "ruska-lit-19"
+kontext = "rusko-19"
+zdroj = "preklad:0003-dostoyevsky-преступленіе-и-наказаніе"
+
+[anna-kareninova]
+nazev = "Anna Kareninová"
+autor = "tolstoj"
+rok = "1873–1877, knižně 1878"
+druh = "epika"
+zanr = "roman"
+forma = "próza"
+smer = "ruska-lit-19"
+kontext = "rusko-19"
+zdroj = "preklad:0001-tolstoy-анна-каренина"
+
+[dobrodruzstvi-toma-sawyera]
+nazev = "Dobrodružství Toma Sawyera"
+autor = "twain"
+rok = "1876"
+druh = "epika"
+zanr = "roman"
+forma = "próza"
+smer = "realismus-svet"
+kontext = "evropa-1848-1914"
+zdroj = "preklad:0180-twain-the-adventures-of-tom-sawyer"
+
+[zabijak]
+nazev = "Zabiják"
+autor = "zola"
+rok = "1877"
+druh = "epika"
+zanr = "roman"
+forma = "próza"
+smer = "realismus-svet"
+kontext = "evropa-1848-1914"
+zdroj = "preklad:0016-zola-l-assommoir"
+
+[domecek-pro-panenky]
+nazev = "Domeček pro panenky (Nora)"
+autor = "ibsen"
+rok = "1879"
+druh = "drama"
+zanr = "cinohra"
+forma = "próza"
+smer = "realismus-svet"
+kontext = "evropa-1848-1914"
+zdroj = "preklad:0028-ibsen-et-dukkehjem"
+
+[kulicka]
+nazev = "Kulička"
+autor = "maupassant"
+rok = "1880"
+druh = "epika"
+zanr = "novela"
+forma = "próza"
+smer = "realismus-svet"
+kontext = "evropa-1848-1914"
+zdroj = "preklad:0046-maupassant-boule-de-suif"
+
+[milacek]
+nazev = "Miláček"
+autor = "maupassant"
+rok = "1885"
+druh = "epika"
+zanr = "roman"
+forma = "próza"
+smer = "realismus-svet"
+kontext = "evropa-1848-1914"
+zdroj = "preklad:0013-maupassant-bel-ami"
+wiki = "Miláček (román)"
+
+[visnovy-sad]
+nazev = "Višňový sad"
+autor = "cechov"
+rok = "1904"
+druh = "drama"
+zanr = "cinohra"
+forma = "próza"
+smer = "ruska-lit-19"
+kontext = "rusko-19"
+zdroj = "preklad:0024-chekhov-вишневыи-сад"
+
+[kvety-zla]
+nazev = "Květy zla"
+autor = "baudelaire"
+rok = "1857"
+druh = "lyrika"
+zanr = "lyricka-sbirka"
+forma = "verš"
+smer = "moderna-svet"
+kontext = "evropa-1848-1914"
+zdroj = "preklad:0007-baudelaire-les-fleurs-du-mal"
+
+[opily-korab]
+nazev = "Opilý koráb"
+autor = "rimbaud"
+rok = "1871"
+druh = "lyrika"
+zanr = "lyricka-sbirka"
+forma = "verš"
+smer = "moderna-svet"
+kontext = "evropa-1848-1914"
+zdroj = "preklad:0121-rimbaud-le-bateau-ivre"
+
+[obraz-doriana-graye]
+nazev = "Obraz Doriana Graye"
+autor = "wilde"
+rok = "1890, knižně 1891"
+druh = "epika"
+zanr = "roman"
+forma = "próza"
+smer = "moderna-svet"
+kontext = "evropa-1848-1914"
+zdroj = "preklad:0189-wilde-the-picture-of-dorian-gray"
+
+[strasidlo-cantervillske]
+nazev = "Strašidlo cantervillské"
+autor = "wilde"
+rok = "1887"
+druh = "epika"
+zanr = "povidky"
+forma = "próza"
+smer = "moderna-svet"
+kontext = "evropa-1848-1914"
+zdroj = "preklad:0030-wilde-the-canterville-ghost"
+
+[jak-je-dulezite-miti-filipa]
+nazev = "Jak je důležité míti Filipa"
+autor = "wilde"
+rok = "1895"
+druh = "drama"
+zanr = "komedie"
+forma = "próza"
+smer = "moderna-svet"
+kontext = "evropa-1848-1914"
+zdroj = "preklad:0005-wilde-the-importance-of-being-earnest"
+
+# ---------- 20. století: svět ----------
+
+[alkoholy]
+nazev = "Alkoholy (Pásmo)"
+autor = "apollinaire"
+rok = "1913"
+druh = "lyrika"
+zanr = "lyricka-sbirka"
+forma = "verš"
+smer = "avantgarda-svet"
+kontext = "evropa-1848-1914"
+zdroj = "preklad:0215-apollinaire-alcools"
+
+# Kafka psal v Praze, kontextem je proto Praha na přelomu století.
+[promena]
+nazev = "Proměna"
+autor = "kafka"
+rok = "napsáno 1912, vydáno 1915"
+druh = "epika"
+zanr = "novela"
+forma = "próza"
+smer = "modernismus-proza"
+kontext = "cechy-1890-1918"
+zdroj = "preklad:0083-kafka-die-verwandlung"
+
+[proces]
+nazev = "Proces"
+autor = "kafka"
+rok = "napsáno 1914–1915, vydáno 1925"
+druh = "epika"
+zanr = "roman"
+forma = "próza"
+smer = "modernismus-proza"
+kontext = "cechy-1890-1918"
+zdroj = "preklad:0137-kafka-der-prozess"
+
+[petr-a-lucie]
+nazev = "Petr a Lucie"
+autor = "rolland"
+rok = "1920"
+druh = "epika"
+zanr = "novela"
+forma = "próza"
+smer = "svet-proza-1-pol-20"
+kontext = "prvni-svetova"
+zdroj = "preklad:0902-rolland-pierre-et-luce"
+
+[na-zapadni-fronte-klid]
+nazev = "Na západní frontě klid"
+autor = "remarque"
+rok = "1929"
+druh = "epika"
+zanr = "roman"
+forma = "próza"
+smer = "svet-proza-1-pol-20"
+kontext = "prvni-svetova"
+
+[velky-gatsby]
+nazev = "Velký Gatsby"
+autor = "fitzgerald"
+rok = "1925"
+druh = "epika"
+zanr = "roman"
+forma = "próza"
+smer = "svet-proza-1-pol-20"
+kontext = "usa-1918-1945"
+zdroj = "preklad:0113-fitzgerald-the-great-gatsby"
+
+[o-mysich-a-lidech]
+nazev = "O myších a lidech"
+autor = "steinbeck"
+rok = "1937"
+druh = "epika"
+zanr = "novela"
+forma = "próza"
+smer = "svet-proza-1-pol-20"
+kontext = "usa-1918-1945"
+
+[starec-a-more]
+nazev = "Stařec a moře"
+autor = "hemingway"
+rok = "1952"
+druh = "epika"
+zanr = "novela"
+forma = "próza"
+smer = "svet-proza-1-pol-20"
+kontext = "svet-po-1945"
+
+[maly-princ]
+nazev = "Malý princ"
+autor = "saint-exupery"
+rok = "1943"
+druh = "epika"
+zanr = "pohadka"
+forma = "próza"
+smer = "svet-proza-1-pol-20"
+kontext = "druha-svetova"
+zdroj = "preklad:0175-saintexupery-le-petit-prince"
+
+[mistr-a-marketka]
+nazev = "Mistr a Markétka"
+autor = "bulgakov"
+rok = "psáno 1928–1940, vydáno 1966–1967"
+druh = "epika"
+zanr = "roman"
+forma = "próza"
+smer = "ruska-lit-20"
+kontext = "sssr"
+zdroj = "preklad:0001-bulgakov-мастер-и-маргарита"
+
+[konec-civilizace]
+nazev = "Konec civilizace"
+autor = "huxley"
+rok = "1932"
+druh = "epika"
+zanr = "roman"
+forma = "próza"
+smer = "antiutopie"
+kontext = "evropa-1918-1939"
+
+# Farma zvířat vznikla za války, ale jejím tématem je sovětská revoluce a stalinismus.
+[farma-zvirat]
+nazev = "Farma zvířat"
+autor = "orwell"
+rok = "1945"
+druh = "epika"
+zanr = "pohadka"
+forma = "próza"
+smer = "antiutopie"
+kontext = "sssr"
+zdroj = "preklad:0161-orwell-animal-farm"
+
+[1984]
+nazev = "1984"
+autor = "orwell"
+rok = "1949"
+druh = "epika"
+zanr = "roman"
+forma = "próza"
+smer = "antiutopie"
+kontext = "svet-po-1945"
+zdroj = "preklad:0003-orwell-nineteen-eighty-four"
+wiki = "1984 (román)"
+
+[451-stupnu-fahrenheita]
+nazev = "451 stupňů Fahrenheita"
+autor = "bradbury"
+rok = "1953"
+druh = "epika"
+zanr = "roman"
+forma = "próza"
+smer = "antiutopie"
+kontext = "svet-po-1945"
+
+[cizinec]
+nazev = "Cizinec"
+autor = "camus"
+rok = "1942"
+druh = "epika"
+zanr = "novela"
+forma = "próza"
+smer = "existencialismus"
+kontext = "druha-svetova"
+
+[kdo-chyta-v-zite]
+nazev = "Kdo chytá v žitě"
+autor = "salinger"
+rok = "1951"
+druh = "epika"
+zanr = "roman"
+forma = "próza"
+smer = "svet-proza-po-1945"
+kontext = "svet-po-1945"
+
+[pan-much]
+nazev = "Pán much"
+autor = "golding"
+rok = "1954"
+druh = "epika"
+zanr = "roman"
+forma = "próza"
+smer = "svet-proza-po-1945"
+kontext = "svet-po-1945"
+
+[na-ceste]
+nazev = "Na cestě"
+autor = "kerouac"
+rok = "1957"
+druh = "epika"
+zanr = "roman"
+forma = "próza"
+smer = "beat-generation"
+kontext = "svet-po-1945"
+
+[vyhodme-ho-z-kola-ven]
+nazev = "Vyhoďme ho z kola ven"
+autor = "kesey"
+rok = "1962"
+druh = "epika"
+zanr = "roman"
+forma = "próza"
+smer = "beat-generation"
+kontext = "svet-po-1945"
+
+[hlava-xxii]
+nazev = "Hlava XXII"
+autor = "heller"
+rok = "1961"
+druh = "epika"
+zanr = "roman"
+forma = "próza"
+smer = "svet-proza-po-1945"
+kontext = "druha-svetova"
+
+[jatka-c-5]
+nazev = "Jatka č. 5"
+autor = "vonnegut"
+rok = "1969"
+druh = "epika"
+zanr = "roman"
+forma = "próza"
+smer = "svet-proza-po-1945"
+kontext = "druha-svetova"
+
+[sofiina-volba]
+nazev = "Sophiina volba"
+autor = "styron"
+rok = "1979"
+druh = "epika"
+zanr = "roman"
+forma = "próza"
+smer = "svet-proza-po-1945"
+kontext = "druha-svetova"
+
+[cekani-na-godota]
+nazev = "Čekání na Godota"
+autor = "beckett"
+rok = "1952, premiéra 1953"
+druh = "drama"
+zanr = "absurdni-hra"
+forma = "próza"
+smer = "absurdni-drama"
+kontext = "svet-po-1945"
+
+[jeden-den-ivana-denisovice]
+nazev = "Jeden den Ivana Děnisoviče"
+autor = "solzenicyn"
+rok = "1962"
+druh = "epika"
+zanr = "novela"
+forma = "próza"
+smer = "ruska-lit-20"
+kontext = "sssr"
+
+[sto-roku-samoty]
+nazev = "Sto roků samoty"
+autor = "marquez"
+rok = "1967"
+druh = "epika"
+zanr = "roman"
+forma = "próza"
+smer = "svet-proza-po-1945"
+kontext = "svet-po-1945"
+
+# ---------- Česká literatura do roku 1918 ----------
+
+[maj]
+nazev = "Máj"
+autor = "macha"
+rok = "1836"
+druh = "lyrickoepický"
+zanr = "poema"
+forma = "verš"
+smer = "romantismus-cz"
+kontext = "cechy-obrozeni"
+zdroj = "wikizdroje:Máj (Mácha)"
+wiki = "Máj (báseň)"
+
+[kytice]
+nazev = "Kytice z pověstí národních"
+autor = "erben"
+rok = "1853, rozšířené vydání 1861"
+druh = "lyrickoepický"
+zanr = "balada"
+forma = "verš"
+smer = "romantismus-cz"
+kontext = "cechy-1848-1900"
+zdroj = "wikizdroje:Kytice z pověstí národních"
+wiki = "Kytice z pověstí národních"
+
+[babicka]
+nazev = "Babička"
+autor = "nemcova"
+rok = "1855"
+druh = "epika"
+zanr = "roman"
+forma = "próza"
+smer = "romantismus-cz"
+kontext = "cechy-1848-1900"
+zdroj = "wikizdroje:Babička"
+wiki = "Babička (kniha)"
+
+[tyrolske-elegie]
+nazev = "Tyrolské elegie"
+autor = "havlicek"
+rok = "napsáno 1852, vydáno 1861"
+druh = "lyrickoepický"
+zanr = "satiricka-basen"
+forma = "verš"
+smer = "romantismus-cz"
+kontext = "cechy-1848-1900"
+zdroj = "wikizdroje:Tyrolské elegie"
+
+[strakonicky-dudak]
+nazev = "Strakonický dudák aneb Hody divých žen"
+autor = "tyl"
+rok = "1847"
+druh = "drama"
+zanr = "cinohra"
+forma = "próza"
+smer = "obrozeni-lit"
+kontext = "cechy-obrozeni"
+
+[povidky-malostranske]
+nazev = "Povídky malostranské"
+autor = "neruda"
+rok = "1877 (časopisecky od 1875)"
+druh = "epika"
+zanr = "povidky"
+forma = "próza"
+smer = "cz-majovci"
+kontext = "cechy-1848-1900"
+zdroj = "wikizdroje:Povídky malostranské"
+
+[noc-na-karlstejne]
+nazev = "Noc na Karlštejně"
+autor = "vrchlicky"
+rok = "1884"
+druh = "drama"
+zanr = "komedie"
+forma = "próza"
+smer = "cz-majovci"
+kontext = "cechy-1848-1900"
+zdroj = "wikizdroje:Noc na Karlštejně"
+
+[stare-povesti-ceske]
+nazev = "Staré pověsti české"
+autor = "jirasek"
+rok = "1894"
+druh = "epika"
+zanr = "poveti"
+forma = "próza"
+smer = "cz-realismus"
+kontext = "cechy-1848-1900"
+zdroj = "wikizdroje:Staré pověsti české"
+
+[marysa]
+nazev = "Maryša"
+autor = "mrstikove"
+rok = "1894"
+druh = "drama"
+zanr = "cinohra"
+forma = "próza"
+smer = "cz-realismus"
+kontext = "cechy-1848-1900"
+
+[slezske-pisne]
+nazev = "Slezské písně"
+autor = "bezruc"
+rok = "1909 (časopisecky od 1899)"
+druh = "lyrika"
+zanr = "lyricka-sbirka"
+forma = "verš"
+smer = "cz-moderna"
+kontext = "cechy-1890-1918"
+
+[stribrny-vitr]
+nazev = "Stříbrný vítr"
+autor = "sramek"
+rok = "1910"
+druh = "epika"
+zanr = "roman"
+forma = "próza"
+smer = "cz-moderna"
+kontext = "cechy-1890-1918"
+
+[krysar]
+nazev = "Krysař"
+autor = "dyk"
+rok = "1915"
+druh = "epika"
+zanr = "novela"
+forma = "próza"
+smer = "cz-moderna"
+kontext = "cechy-1890-1918"
+zdroj = "wikizdroje:Krysař"
+
+# ---------- Česká literatura 1918–1945 ----------
+
+[svejk]
+nazev = "Osudy dobrého vojáka Švejka za světové války"
+autor = "hasek"
+rok = "1921–1923"
+druh = "epika"
+zanr = "roman"
+forma = "próza"
+smer = "cz-mezivalecna-proza-drama"
+kontext = "prvni-svetova"
+zdroj = "wikizdroje:Osudy dobrého vojáka Švejka za světové války"
+
+[rur]
+nazev = "R.U.R."
+autor = "capek"
+rok = "1920"
+druh = "drama"
+zanr = "cinohra"
+forma = "próza"
+smer = "cz-mezivalecna-proza-drama"
+kontext = "cechy-1918-1938"
+zdroj = "wikizdroje:R.U.R."
+
+[bila-nemoc]
+nazev = "Bílá nemoc"
+autor = "capek"
+rok = "1937"
+druh = "drama"
+zanr = "cinohra"
+forma = "próza"
+smer = "cz-mezivalecna-proza-drama"
+kontext = "cechy-1918-1938"
+zdroj = "wikizdroje:Bílá nemoc"
+
+[valka-s-mloky]
+nazev = "Válka s mloky"
+autor = "capek"
+rok = "1936"
+druh = "epika"
+zanr = "roman"
+forma = "próza"
+smer = "cz-mezivalecna-proza-drama"
+kontext = "cechy-1918-1938"
+zdroj = "wikizdroje:Válka s mloky"
+
+[tezka-hodina]
+nazev = "Těžká hodina"
+autor = "wolker"
+rok = "1922"
+druh = "lyrika"
+zanr = "lyricka-sbirka"
+forma = "verš"
+smer = "cz-mezivalecna-poezie"
+kontext = "cechy-1918-1938"
+zdroj = "wikizdroje:Těžká hodina"
+
+[edison]
+nazev = "Edison"
+autor = "nezval"
+rok = "1928"
+druh = "lyrika"
+zanr = "poema"
+forma = "verš"
+smer = "cz-mezivalecna-poezie"
+kontext = "cechy-1918-1938"
+
+[nikola-suhaj]
+nazev = "Nikola Šuhaj loupežník"
+autor = "olbracht"
+rok = "1933"
+druh = "epika"
+zanr = "roman"
+forma = "próza"
+smer = "cz-mezivalecna-proza-drama"
+kontext = "cechy-1918-1938"
+
+[rozmarne-leto]
+nazev = "Rozmarné léto"
+autor = "vancura"
+rok = "1926"
+druh = "epika"
+zanr = "novela"
+forma = "próza"
+smer = "cz-mezivalecna-proza-drama"
+kontext = "cechy-1918-1938"
+zdroj = "wikizdroje:Rozmarné léto"
+
+[marketa-lazarova]
+nazev = "Markéta Lazarová"
+autor = "vancura"
+rok = "1931"
+druh = "epika"
+zanr = "roman"
+forma = "próza"
+smer = "cz-mezivalecna-proza-drama"
+kontext = "cechy-1918-1938"
+
+[petrolejove-lampy]
+nazev = "Petrolejové lampy"
+autor = "havlicek-jaroslav"
+rok = "1935"
+druh = "epika"
+zanr = "roman"
+forma = "próza"
+smer = "cz-mezivalecna-proza-drama"
+kontext = "cechy-1918-1938"
+
+# Psáno za protektorátu (1943), vydáno 1946; vypráví o dětství před první světovou válkou.
+[bylo-nas-pet]
+nazev = "Bylo nás pět"
+autor = "polacek"
+rok = "napsáno 1943, vydáno 1946"
+druh = "epika"
+zanr = "roman"
+forma = "próza"
+smer = "cz-mezivalecna-proza-drama"
+kontext = "druha-svetova"
+zdroj = "wikizdroje:Bylo nás pět"
+
+[saturnin]
+nazev = "Saturnin"
+autor = "jirotka"
+rok = "1942"
+druh = "epika"
+zanr = "roman"
+forma = "próza"
+smer = "cz-mezivalecna-proza-drama"
+kontext = "druha-svetova"
+
+# ---------- Česká literatura po roce 1945 ----------
+
+[romeo-julie-a-tma]
+nazev = "Romeo, Julie a tma"
+autor = "otcenasek"
+rok = "1958"
+druh = "epika"
+zanr = "novela"
+forma = "próza"
+smer = "cz-2sv-lit"
+kontext = "druha-svetova"
+
+[modlitba-pro-katerinu-horovitzovou]
+nazev = "Modlitba pro Kateřinu Horovitzovou"
+autor = "lustig"
+rok = "1964"
+druh = "epika"
+zanr = "novela"
+forma = "próza"
+smer = "cz-2sv-lit"
+kontext = "druha-svetova"
+
+[spalovac-mrtvol]
+nazev = "Spalovač mrtvol"
+autor = "fuks"
+rok = "1967"
+druh = "epika"
+zanr = "novela"
+forma = "próza"
+smer = "cz-2sv-lit"
+kontext = "druha-svetova"
+wiki = "Spalovač mrtvol"
+
+[zbabelci]
+nazev = "Zbabělci"
+autor = "skvorecky"
+rok = "1958"
+druh = "epika"
+zanr = "roman"
+forma = "próza"
+smer = "cz-2sv-lit"
+kontext = "druha-svetova"
+
+[ostre-sledovane-vlaky]
+nazev = "Ostře sledované vlaky"
+autor = "hrabal"
+rok = "1965"
+druh = "epika"
+zanr = "novela"
+forma = "próza"
+smer = "cz-2sv-lit"
+kontext = "druha-svetova"
+
+[obsluhoval-jsem-anglickeho-krale]
+nazev = "Obsluhoval jsem anglického krále"
+autor = "hrabal"
+rok = "napsáno 1971, samizdat 1971, oficiálně 1989"
+druh = "epika"
+zanr = "roman"
+forma = "próza"
+smer = "cz-proza-1945-1989"
+kontext = "cs-1968-1989"
+
+[smrt-krasnych-srncu]
+nazev = "Smrt krásných srnců"
+autor = "pavel"
+rok = "1971"
+druh = "epika"
+zanr = "povidky"
+forma = "próza"
+smer = "cz-proza-1945-1989"
+kontext = "cs-1968-1989"
+
+[zert]
+nazev = "Žert"
+autor = "kundera"
+rok = "1967"
+druh = "epika"
+zanr = "roman"
+forma = "próza"
+smer = "cz-proza-1945-1989"
+kontext = "cs-1945-1968"
+
+[nesnesitelna-lehkost-byti]
+nazev = "Nesnesitelná lehkost bytí"
+autor = "kundera"
+rok = "1984 (francouzsky), česky 1985 v Torontu"
+druh = "epika"
+zanr = "roman"
+forma = "próza"
+smer = "cz-proza-1945-1989"
+kontext = "cs-1968-1989"
+
+[zahradni-slavnost]
+nazev = "Zahradní slavnost"
+autor = "havel"
+rok = "1963"
+druh = "drama"
+zanr = "absurdni-hra"
+forma = "próza"
+smer = "cz-drama-po-1945"
+kontext = "cs-1945-1968"
+
+[audience]
+nazev = "Audience"
+autor = "havel"
+rok = "1975"
+druh = "drama"
+zanr = "absurdni-hra"
+forma = "próza"
+smer = "cz-drama-po-1945"
+kontext = "cs-1968-1989"
+
+[romance-pro-kridlovku]
+nazev = "Romance pro křídlovku"
+autor = "hrubin"
+rok = "1962"
+druh = "lyrickoepický"
+zanr = "poema"
+forma = "verš"
+smer = "cz-poezie-po-1945"
+kontext = "cs-1945-1968"
+
+[maminka]
+nazev = "Maminka"
+autor = "seifert"
+rok = "1954"
+druh = "lyrika"
+zanr = "lyricka-sbirka"
+forma = "verš"
+smer = "cz-poezie-po-1945"
+kontext = "cs-1945-1968"
+
+[fimfarum]
+nazev = "Fimfárum"
+autor = "werich"
+rok = "1960"
+druh = "epika"
+zanr = "pohadka"
+forma = "próza"
+smer = "cz-proza-1945-1989"
+kontext = "cs-1945-1968"
+
+[memento]
+nazev = "Memento"
+autor = "john"
+rok = "1986"
+druh = "epika"
+zanr = "roman"
+forma = "próza"
+smer = "cz-proza-1945-1989"
+kontext = "cs-1968-1989"
+
+[bajecna-leta-pod-psa]
+nazev = "Báječná léta pod psa"
+autor = "viewegh"
+rok = "1992"
+druh = "epika"
+zanr = "roman"
+forma = "próza"
+smer = "cz-lit-po-1989"
+kontext = "cs-po-1989"
+
+# ---------- Doplněno 28. 11. 2026 podle seznamů četby k maturitě ----------
+# Zdroje: Vojtíšek, Analýza seznamů děl k maturitě (FF UK, 340 škol, 2019/2020; díla na víc než 30 % škol)
+# a 7 školních seznamů z let 2021–2027 (díla aspoň ve 4 ze 7). Počty jsou u každého díla v komentáři.
+
+# Vojtíšek 76,8 %, školy 7/7
+[poe-povidky]
+nazev = "Povídky (Jáma a kyvadlo, Zánik domu Usherů, Černý kocour)"
+autor = "poe"
+rok = "1839–1845"
+druh = "epika"
+zanr = "povidky"
+forma = "próza"
+smer = "romantismus-svet"
+kontext = "evropa-1789-1848"
+zdroj = "preklad:0228-poe-the-fall-of-the-house-of-usher"
+wiki = "Edgar Allan Poe"
+
+# Vojtíšek 72,9 %, školy 6/7
+[pygmalion]
+nazev = "Pygmalion"
+autor = "shaw"
+rok = "1913"
+druh = "drama"
+zanr = "komedie"
+forma = "próza"
+smer = "realismus-svet"
+kontext = "evropa-1848-1914"
+wiki = "Pygmalion (divadelní hra)"
+
+# Vojtíšek 46,2 %, školy 4/7
+zdroj = "preklad:0901-shaw-pygmalion"
+[zkroceni-zle-zeny]
+nazev = "Zkrocení zlé ženy"
+autor = "shakespeare"
+rok = "asi 1590–1592"
+druh = "drama"
+zanr = "komedie"
+forma = "verš i próza"
+smer = "renesance-lit"
+kontext = "renesance"
+zdroj = "preklad:0064-shakespeare-the-taming-of-the-shrew"
+
+# Vojtíšek 36,2 %, školy 2/7
+[sluha-dvou-panu]
+nazev = "Sluha dvou pánů"
+autor = "goldoni"
+rok = "1745"
+druh = "drama"
+zanr = "komedie"
+forma = "próza"
+smer = "osvicenstvi-lit"
+kontext = "osvicenstvi"
+zdroj = "preklad:0014-goldoni-il-servitore-di-due-padroni"
+
+# Vojtíšek 41,2 %, školy 3/7
+[bible]
+nazev = "Bible (Starý a Nový zákon, výběr)"
+autor = "anonym-bible"
+rok = "asi 10. století př. n. l. – 2. století n. l."
+druh = "epika"
+zanr = "posvatny-text"
+forma = "verš i próza"
+smer = "orient-lit"
+kontext = "starovek-orient"
+wiki = "Bible"
+
+# Vojtíšek 40,6 %, školy 4/7
+[hobit]
+nazev = "Hobit aneb Cesta tam a zase zpátky"
+autor = "tolkien"
+rok = "1937"
+druh = "epika"
+zanr = "roman"
+forma = "próza"
+smer = "svet-proza-1-pol-20"
+kontext = "evropa-1918-1939"
+wiki = "Hobit"
+
+# Vojtíšek 31,5 %, školy 4/7 (Pán prstenů)
+[spolecenstvo-prstenu]
+nazev = "Pán prstenů: Společenstvo Prstenu"
+autor = "tolkien"
+rok = "1954"
+druh = "epika"
+zanr = "roman"
+forma = "próza"
+smer = "svet-proza-po-1945"
+kontext = "svet-po-1945"
+wiki = "Pán prstenů: Společenstvo Prstenu"
+
+# Vojtíšek 32,1 %, školy 3/7
+[komu-zvoni-hrana]
+nazev = "Komu zvoní hrana"
+autor = "hemingway"
+rok = "1940"
+druh = "epika"
+zanr = "roman"
+forma = "próza"
+smer = "svet-proza-1-pol-20"
+kontext = "evropa-1918-1939"
+
+# školy 4/7
+[tri-kamaradi]
+nazev = "Tři kamarádi"
+autor = "remarque"
+rok = "1936, česky 1938"
+druh = "epika"
+zanr = "roman"
+forma = "próza"
+smer = "svet-proza-1-pol-20"
+kontext = "evropa-1918-1939"
+
+# Vojtíšek 31,5 %, školy 2/7
+[denik-anne-frankove]
+nazev = "Deník Anne Frankové"
+autor = "frankova"
+rok = "psán 1942–1944, vydán 1947"
+druh = "epika"
+zanr = "denik"
+forma = "próza"
+smer = "svet-proza-po-1945"
+kontext = "druha-svetova"
+wiki = "Deník Anne Frankové"
+
+# Vojtíšek 35,3 %, školy 3/7
+[horalka]
+nazev = "Horalka"
+autor = "moravia"
+rok = "1957"
+druh = "epika"
+zanr = "roman"
+forma = "próza"
+smer = "svet-proza-po-1945"
+kontext = "druha-svetova"
+wiki = "Horalka (román)"
+
+# Vojtíšek 52,6 %, školy 6/7
+[lolita]
+nazev = "Lolita"
+autor = "nabokov"
+rok = "1955"
+druh = "epika"
+zanr = "roman"
+forma = "próza"
+smer = "svet-proza-po-1945"
+kontext = "svet-po-1945"
+
+# Vojtíšek 56,8 %, školy 7/7
+[jmeno-ruze]
+nazev = "Jméno růže"
+autor = "eco"
+rok = "1980"
+druh = "epika"
+zanr = "roman"
+forma = "próza"
+smer = "svet-proza-po-1945"
+kontext = "svet-po-1945"
+wiki = "Jméno růže"
+
+# Vojtíšek 33,5 %, školy 2/7
+[my-deti-ze-stanice-zoo]
+nazev = "My děti ze stanice ZOO"
+autor = "christiane-f"
+rok = "1978"
+druh = "epika"
+zanr = "denik"
+forma = "próza"
+smer = "svet-proza-po-1945"
+kontext = "svet-po-1945"
+wiki = "My děti ze stanice ZOO"
+
+# Vojtíšek 31,5 %, školy 1/7
+[alchymista]
+nazev = "Alchymista"
+autor = "coelho"
+rok = "1988"
+druh = "epika"
+zanr = "roman"
+forma = "próza"
+smer = "svet-proza-po-1945"
+kontext = "svet-po-1945"
+wiki = "Alchymista"
+
+# Vojtíšek 50,6 %, školy 2/7
+[diva-bara]
+nazev = "Divá Bára"
+autor = "nemcova"
+rok = "1856"
+druh = "epika"
+zanr = "povidky"
+forma = "próza"
+smer = "romantismus-cz"
+kontext = "cechy-1848-1900"
+zdroj = "wikizdroje:Divá Bára (Němcová)"
+wiki = "Divá Bára"
+
+# Vojtíšek 57,9 %, školy 4/7
+[kral-lavra]
+nazev = "Král Lávra"
+autor = "havlicek"
+rok = "napsán 1854, vydán 1870"
+druh = "lyrickoepický"
+zanr = "satiricka-basen"
+forma = "verš"
+smer = "romantismus-cz"
+kontext = "cechy-1848-1900"
+zdroj = "wikizdroje:Král Lávra"
+wiki = "Král Lávra (báseň)"
+
+# Vojtíšek 33,2 %, školy 2/7
+[krest-svateho-vladimira]
+nazev = "Křest svatého Vladimíra"
+autor = "havlicek"
+rok = "psán 1848–1854, vydán 1876"
+druh = "lyrickoepický"
+zanr = "satiricka-basen"
+forma = "verš"
+smer = "romantismus-cz"
+kontext = "cechy-1848-1900"
+zdroj = "wikizdroje:Křest svatého Vladimíra"
+wiki = "Křest svatého Vladimíra"
+
+# Vojtíšek 33,2 %, školy 5/7
+[balady-a-romance]
+nazev = "Balady a romance"
+autor = "neruda"
+rok = "1883"
+druh = "lyrickoepický"
+zanr = "balada"
+forma = "verš"
+smer = "cz-majovci"
+kontext = "cechy-1848-1900"
+zdroj = "wikizdroje:Balady a romance"
+wiki = "Balady a romance"
+
+# školy 5/7
+[svaty-xaverius]
+nazev = "Svatý Xaverius"
+autor = "arbes"
+rok = "1873"
+druh = "epika"
+zanr = "novela"
+forma = "próza"
+smer = "cz-majovci"
+kontext = "cechy-1848-1900"
+zdroj = "wikizdroje:Svatý Xaverius"
+wiki = "Svatý Xaverius"
+
+# Vojtíšek 34,4 %, školy 3/7
+[vylet-pana-broucka]
+nazev = "Nový epochální výlet pana Broučka, tentokráte do XV. století"
+autor = "cech"
+rok = "1888"
+druh = "epika"
+zanr = "roman"
+forma = "próza"
+smer = "cz-majovci"
+kontext = "cechy-1848-1900"
+zdroj = "wikizdroje:Nový epochální výlet pana Broučka, tentokráte do XV. století"
+wiki = "Nový epochální výlet pana Broučka, tentokráte do XV. století"
+
+# Vojtíšek 46,2 %, školy 2/7
+[povidky-z-jedne-kapsy]
+nazev = "Povídky z jedné kapsy"
+autor = "capek"
+rok = "1929"
+druh = "epika"
+zanr = "povidky"
+forma = "próza"
+smer = "cz-mezivalecna-proza-drama"
+kontext = "cechy-1918-1938"
+zdroj = "wikizdroje:Povídky z jedné kapsy"
+wiki = "Povídky z jedné kapsy"
+
+# Vojtíšek 34,1 %, školy 4/7
+[matka]
+nazev = "Matka"
+autor = "capek"
+rok = "1938"
+druh = "drama"
+zanr = "cinohra"
+forma = "próza"
+smer = "cz-mezivalecna-proza-drama"
+kontext = "cechy-1918-1938"
+zdroj = "wikizdroje:Matka (Čapek)"
+wiki = "Matka (divadelní hra)"
+
+# Vojtíšek 31,8 %, školy 2/7
+[krakatit]
+nazev = "Krakatit"
+autor = "capek"
+rok = "1924"
+druh = "epika"
+zanr = "roman"
+forma = "próza"
+smer = "cz-mezivalecna-proza-drama"
+kontext = "cechy-1918-1938"
+zdroj = "wikizdroje:Krakatit"
+wiki = "Krakatit"
+
+# školy 5/7
+[hordubal]
+nazev = "Hordubal"
+autor = "capek"
+rok = "1933"
+druh = "epika"
+zanr = "roman"
+forma = "próza"
+smer = "cz-mezivalecna-proza-drama"
+kontext = "cechy-1918-1938"
+zdroj = "wikizdroje:Hordubal"
+wiki = "Hordubal"
+
+# Vojtíšek 33,2 %, školy 4/7
+[manon-lescaut]
+nazev = "Manon Lescaut"
+autor = "nezval"
+rok = "1940"
+druh = "drama"
+zanr = "cinohra"
+forma = "verš"
+smer = "cz-mezivalecna-poezie"
+kontext = "druha-svetova"
+wiki = "Vítězslav Nezval"
+
+# Vojtíšek 48,2 %, školy 4/7
+[smesne-lasky]
+nazev = "Směšné lásky"
+autor = "kundera"
+rok = "1963–1969"
+druh = "epika"
+zanr = "povidky"
+forma = "próza"
+smer = "cz-proza-1945-1989"
+kontext = "cs-1945-1968"
+wiki = "Směšné lásky"
+
+# Vojtíšek 32,6 %, školy 2/7
+[kladivo-na-carodejnice]
+nazev = "Kladivo na čarodějnice"
+autor = "kaplicky"
+rok = "1963"
+druh = "epika"
+zanr = "roman"
+forma = "próza"
+smer = "cz-proza-1945-1989"
+kontext = "cs-1945-1968"
+wiki = "Kladivo na čarodějnice (román)"
+
+# školy 4/7
+[jak-jsem-potkal-ryby]
+nazev = "Jak jsem potkal ryby"
+autor = "pavel"
+rok = "1974"
+druh = "epika"
+zanr = "povidky"
+forma = "próza"
+smer = "cz-proza-1945-1989"
+kontext = "cs-1968-1989"
+wiki = "Jak jsem potkal ryby"
+
+# Vojtíšek 38,5 %, školy 4/7
+[blues-pro-blaznivou-holku]
+nazev = "Blues pro bláznivou holku"
+autor = "hrabe"
+rok = "psáno 1957–1965, vydáno 1990"
+druh = "lyrika"
+zanr = "lyricka-sbirka"
+forma = "verš"
+smer = "cz-poezie-po-1945"
+kontext = "cs-1945-1968"
+wiki = "Blues pro bláznivou holku"
+
+# Vojtíšek 31,8 %, školy 1/7
+[kniska-karla-kryla]
+nazev = "Kníška Karla Kryla"
+autor = "kryl"
+rok = "1972"
+druh = "lyrika"
+zanr = "lyricka-sbirka"
+forma = "verš"
+smer = "cz-poezie-po-1945"
+kontext = "cs-1968-1989"
+wiki = "Kníška Karla Kryla"
+
+# autoři Svěrák a Smoljak u Vojtíška na 55,9 % škol, školy 4/7
+[dobyti-severniho-polu]
+nazev = "Dobytí severního pólu"
+autor = "sverak-smoljak"
+rok = "1985"
+druh = "drama"
+zanr = "komedie"
+forma = "próza"
+smer = "cz-drama-po-1945"
+kontext = "cs-1968-1989"
+wiki = "Dobytí severního pólu"
+
+# Vojtíšek 34,4 %, školy 3/7
+[hrdy-budzes]
+nazev = "Hrdý Budžes"
+autor = "douskova"
+rok = "1998"
+druh = "epika"
+zanr = "roman"
+forma = "próza"
+smer = "cz-lit-po-1989"
+kontext = "cs-po-1989"
+wiki = "Hrdý Budžes"
+
+# autorka Legátová u Vojtíška na 41,8 % škol, školy 3/7
+[zelary]
+nazev = "Želary"
+autor = "legatova"
+rok = "2001"
+druh = "epika"
+zanr = "povidky"
+forma = "próza"
+smer = "cz-lit-po-1989"
+kontext = "cs-po-1989"
+wiki = "Želary"
+
+# školy 6/7
+[hana]
+nazev = "Hana"
+autor = "mornstajnova"
+rok = "2017"
+druh = "epika"
+zanr = "roman"
+forma = "próza"
+smer = "cz-lit-po-1989"
+kontext = "cs-po-1989"
+wiki = "Hana (kniha)"

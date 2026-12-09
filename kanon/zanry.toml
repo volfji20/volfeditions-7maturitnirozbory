@@ -1,0 +1,94 @@
+# Literární druh a žánr. Krátký teoretický modul, v knize stojí hned za rozborem druhu a žánru konkrétního díla.
+# druh: lyrika, epika, drama, lyrickoepický (kombinace).
+
+[epos]
+nazev = "Epos"
+druh = "epika"
+rozsah = "Rozsáhlá veršovaná epická skladba o hrdinských činech, invokace, epiteta, retardace, hexametr; hrdinský, zvířecí, komický epos; eposy antické a středověké."
+
+[poema]
+wiki = ["Poema"]
+nazev = "Lyrickoepická báseň (poema)"
+druh = "lyrickoepický"
+rozsah = "Rozsáhlejší báseň s dějem i silnou lyrickou složkou, romantická poema (Byron, Mácha, Puškin), rozdíl proti eposu a baladě."
+
+[balada]
+nazev = "Balada"
+druh = "lyrickoepický"
+rozsah = "Kratší lyrickoepická báseň s ponurým dějem a tragickým koncem, lidová a umělá balada, gradace, dialog, motiv viny a trestu, nadpřirozené bytosti; u sbírek balad i pojem sbírka."
+
+[lyricka-sbirka]
+wiki = ["Lyrika"]
+nazev = "Básnická sbírka (lyrika)"
+druh = "lyrika"
+rozsah = "Lyrika jako druh, lyrický subjekt, prožitek místo děje; typy lyriky (milostná, přírodní, reflexivní, sociální, duchovní); básnická sbírka a její kompozice; žánry jako píseň, óda, elegie, sonet, volný verš."
+
+[satiricka-basen]
+wiki = ["Satira"]
+nazev = "Satirická báseň"
+druh = "lyrickoepický"
+rozsah = "Satira jako výsměch nešvarům, ironie, parodie, epigram; satirická báseň s dějem; elegie jako protipól."
+
+[tragedie]
+wiki = ["Tragédie"]
+nazev = "Tragédie"
+druh = "drama"
+rozsah = "Drama jako druh (dialog, jevištní poznámky, dějství a scény), tragédie: vznešený hrdina, tragická vina, střet se silnějším, katarze; antická a renesanční tragédie, pětidílná kompozice (expozice, kolize, krize, peripetie, katastrofa)."
+
+[komedie]
+wiki = ["Komedie"]
+nazev = "Komedie"
+druh = "drama"
+rozsah = "Drama jako druh, komedie: zesměšnění lidských slabostí, šťastný konec; komedie charakterů, situační, konverzační; fraška; antická, klasicistní a moderní komedie."
+
+[cinohra]
+wiki = ["Drama"]
+nazev = "Drama (činohra)"
+druh = "drama"
+rozsah = "Drama jako druh, činohra jako vážná hra, která není tragédií ani komedií: sociální, realistické a psychologické drama, tragikomedie, hra s prvky sci-fi a utopie, dramatická báchorka; kompozice dramatu."
+
+[absurdni-hra]
+wiki = ["Absurdní drama"]
+nazev = "Absurdní drama"
+druh = "drama"
+rozsah = "Drama jako druh, absurdní hra: rozpad děje a dialogu, cyklická kompozice, jazyková prázdnota a fráze, groteska, aktovka."
+
+[novela]
+nazev = "Novela"
+druh = "epika"
+rozsah = "Epika jako druh, novela: kratší próza s jednou dějovou linií, nečekaný zvrat (pointa), málo postav; rozdíl proti povídce a románu; filozofická povídka a alegorická novela."
+
+[povidky]
+wiki = ["Povídka"]
+nazev = "Povídka a soubor povídek"
+druh = "epika"
+rozsah = "Epika jako druh, povídka: kratší próza, jednodušší děj, menší počet postav; soubor povídek a rámcová kompozice; pověst a pohádka jako příbuzné žánry."
+
+[roman]
+nazev = "Román"
+druh = "epika"
+rozsah = "Epika jako druh, román: rozsáhlá próza, více dějových linií, vývoj postav; typy románu (historický, společenský, psychologický, dobrodružný, válečný, satirický, filozofický, antiutopický, autobiografický, román ve verších a v dopisech)."
+
+[poveti]
+wiki = ["Pověst"]
+nazev = "Pověst"
+druh = "epika"
+rozsah = "Epika jako druh, pověst: vázaná na konkrétní místo, osobu nebo událost, jádro pravdy, národní funkce; rozdíl proti pohádce, báji a legendě."
+
+[pohadka]
+wiki = ["Pohádka", "Alegorie"]
+nazev = "Pohádka a alegorický příběh"
+druh = "epika"
+rozsah = "Epika jako druh, pohádka lidová a autorská, alegorie a symbol, bajka, filozofická pohádka pro dospělé; vztah k novele."
+
+[posvatny-text]
+wiki = ["Bible", "Starý zákon", "Nový zákon"]
+nazev = "Posvátný text (Bible)"
+druh = "epika"
+rozsah = "Posvátný text jako soubor knih různých žánrů: mýtus o stvoření, příběh, rodokmen, zákon, žalm, přísloví, proroctví, evangelium, podobenství, list, apokalypsa; Starý a Nový zákon, kánon, překlady do češtiny (Bible kralická), vliv biblických motivů na literaturu."
+
+[denik]
+wiki = ["Deník", "Literatura faktu"]
+nazev = "Deník a literatura faktu"
+druh = "epika"
+rozsah = "Deník, autobiografie a literatura faktu: autentický zážitek, ich-forma, datované záznamy, svědectví o době, zapsaná výpověď; rozdíl proti románu a memoárům, otázka pravdivosti a literárního zpracování."

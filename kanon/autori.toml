@@ -1,0 +1,606 @@
+# Autoři. Modul o autorovi je jeden a použije se ve všech rozborech jeho děl.
+# wiki: název článku na české Wikipedii, když se liší od jména (podklady pro ověření faktů).
+# umrti: rok úmrtí, podle něj se pozná, zda je dílo volné (70 let po smrti autora).
+
+[anonym-gilgames]
+jmeno = "Anonymní autor (sumerská a babylonská tradice)"
+kratce = "anonym"
+zivot = "neznámý"
+umrti = -1000
+wiki = "Epos o Gilgamešovi"
+
+[homer]
+jmeno = "Homér"
+zivot = "8. století př. n. l."
+umrti = -700
+
+[sofokles]
+jmeno = "Sofoklés"
+zivot = "asi 496–406 př. n. l."
+umrti = -406
+
+[dante]
+jmeno = "Dante Alighieri"
+kratce = "Dante"
+zivot = "1265–1321"
+umrti = 1321
+
+[boccaccio]
+jmeno = "Giovanni Boccaccio"
+zivot = "1313–1375"
+umrti = 1375
+
+[shakespeare]
+jmeno = "William Shakespeare"
+zivot = "1564–1616"
+umrti = 1616
+
+[cervantes]
+jmeno = "Miguel de Cervantes y Saavedra"
+kratce = "Cervantes"
+zivot = "1547–1616"
+umrti = 1616
+wiki = "Miguel de Cervantes y Saavedra"
+
+[komensky]
+jmeno = "Jan Amos Komenský"
+zivot = "1592–1670"
+umrti = 1670
+
+[moliere]
+jmeno = "Molière"
+zivot = "1622–1673"
+umrti = 1673
+
+[defoe]
+jmeno = "Daniel Defoe"
+zivot = "asi 1660–1731"
+umrti = 1731
+
+[swift]
+jmeno = "Jonathan Swift"
+zivot = "1667–1745"
+umrti = 1745
+
+[voltaire]
+jmeno = "Voltaire"
+zivot = "1694–1778"
+umrti = 1778
+
+[goethe]
+jmeno = "Johann Wolfgang von Goethe"
+zivot = "1749–1832"
+umrti = 1832
+
+[austen]
+jmeno = "Jane Austenová"
+zivot = "1775–1817"
+umrti = 1817
+wiki = "Jane Austenová"
+
+[scott]
+jmeno = "Walter Scott"
+zivot = "1771–1832"
+umrti = 1832
+
+[shelley-mary]
+jmeno = "Mary Shelleyová"
+zivot = "1797–1851"
+umrti = 1851
+
+[hugo]
+jmeno = "Victor Hugo"
+zivot = "1802–1885"
+umrti = 1885
+
+[dumas]
+jmeno = "Alexandre Dumas starší"
+kratce = "Dumas"
+zivot = "1802–1870"
+umrti = 1870
+
+[puskin]
+jmeno = "Alexandr Sergejevič Puškin"
+zivot = "1799–1837"
+umrti = 1837
+
+[lermontov]
+jmeno = "Michail Jurjevič Lermontov"
+zivot = "1814–1841"
+umrti = 1841
+
+[poe]
+jmeno = "Edgar Allan Poe"
+zivot = "1809–1849"
+umrti = 1849
+
+[bronte-emily]
+jmeno = "Emily Brontëová"
+zivot = "1818–1848"
+umrti = 1848
+
+[stendhal]
+jmeno = "Stendhal"
+zivot = "1783–1842"
+umrti = 1842
+
+[balzac]
+jmeno = "Honoré de Balzac"
+zivot = "1799–1850"
+umrti = 1850
+
+[gogol]
+jmeno = "Nikolaj Vasiljevič Gogol"
+zivot = "1809–1852"
+umrti = 1852
+
+[dickens]
+jmeno = "Charles Dickens"
+zivot = "1812–1870"
+umrti = 1870
+
+[flaubert]
+jmeno = "Gustave Flaubert"
+zivot = "1821–1880"
+umrti = 1880
+
+[dostojevskij]
+jmeno = "Fjodor Michajlovič Dostojevskij"
+zivot = "1821–1881"
+umrti = 1881
+
+[tolstoj]
+jmeno = "Lev Nikolajevič Tolstoj"
+zivot = "1828–1910"
+umrti = 1910
+
+[ibsen]
+jmeno = "Henrik Ibsen"
+zivot = "1828–1906"
+umrti = 1906
+
+[twain]
+jmeno = "Mark Twain"
+zivot = "1835–1910"
+umrti = 1910
+
+[zola]
+jmeno = "Émile Zola"
+zivot = "1840–1902"
+umrti = 1902
+
+[maupassant]
+jmeno = "Guy de Maupassant"
+zivot = "1850–1893"
+umrti = 1893
+
+[cechov]
+jmeno = "Anton Pavlovič Čechov"
+zivot = "1860–1904"
+umrti = 1904
+
+[baudelaire]
+jmeno = "Charles Baudelaire"
+zivot = "1821–1867"
+umrti = 1867
+
+[rimbaud]
+jmeno = "Arthur Rimbaud"
+zivot = "1854–1891"
+umrti = 1891
+
+[wilde]
+jmeno = "Oscar Wilde"
+zivot = "1854–1900"
+umrti = 1900
+
+[apollinaire]
+jmeno = "Guillaume Apollinaire"
+zivot = "1880–1918"
+umrti = 1918
+
+[kafka]
+jmeno = "Franz Kafka"
+zivot = "1883–1924"
+umrti = 1924
+
+[rolland]
+jmeno = "Romain Rolland"
+zivot = "1866–1944"
+umrti = 1944
+
+[remarque]
+jmeno = "Erich Maria Remarque"
+zivot = "1898–1970"
+umrti = 1970
+
+[hemingway]
+jmeno = "Ernest Hemingway"
+zivot = "1899–1961"
+umrti = 1961
+
+[fitzgerald]
+jmeno = "Francis Scott Fitzgerald"
+zivot = "1896–1940"
+umrti = 1940
+wiki = "F. Scott Fitzgerald"
+
+[steinbeck]
+jmeno = "John Steinbeck"
+zivot = "1902–1968"
+umrti = 1968
+
+[saint-exupery]
+jmeno = "Antoine de Saint-Exupéry"
+zivot = "1900–1944"
+umrti = 1944
+
+[bulgakov]
+jmeno = "Michail Afanasjevič Bulgakov"
+zivot = "1891–1940"
+umrti = 1940
+
+[orwell]
+jmeno = "George Orwell"
+zivot = "1903–1950"
+umrti = 1950
+
+[huxley]
+jmeno = "Aldous Huxley"
+zivot = "1894–1963"
+umrti = 1963
+
+[bradbury]
+jmeno = "Ray Bradbury"
+zivot = "1920–2012"
+umrti = 2012
+
+[camus]
+jmeno = "Albert Camus"
+zivot = "1913–1960"
+umrti = 1960
+
+[salinger]
+jmeno = "Jerome David Salinger"
+zivot = "1919–2010"
+umrti = 2010
+wiki = "J. D. Salinger"
+
+[golding]
+jmeno = "William Golding"
+zivot = "1911–1993"
+umrti = 1993
+
+[kerouac]
+jmeno = "Jack Kerouac"
+zivot = "1922–1969"
+umrti = 1969
+
+[kesey]
+jmeno = "Ken Kesey"
+zivot = "1935–2001"
+umrti = 2001
+
+[vonnegut]
+jmeno = "Kurt Vonnegut"
+zivot = "1922–2007"
+umrti = 2007
+
+[heller]
+jmeno = "Joseph Heller"
+zivot = "1923–1999"
+umrti = 1999
+
+[styron]
+jmeno = "William Styron"
+zivot = "1925–2006"
+umrti = 2006
+
+[beckett]
+jmeno = "Samuel Beckett"
+zivot = "1906–1989"
+umrti = 1989
+
+[solzenicyn]
+jmeno = "Alexandr Isajevič Solženicyn"
+zivot = "1918–2008"
+umrti = 2008
+
+[marquez]
+jmeno = "Gabriel García Márquez"
+kratce = "García Márquez"
+zivot = "1927–2014"
+umrti = 2014
+
+[macha]
+jmeno = "Karel Hynek Mácha"
+zivot = "1810–1836"
+umrti = 1836
+
+[erben]
+jmeno = "Karel Jaromír Erben"
+zivot = "1811–1870"
+umrti = 1870
+
+[nemcova]
+jmeno = "Božena Němcová"
+zivot = "1820–1862"
+umrti = 1862
+
+[havlicek]
+jmeno = "Karel Havlíček Borovský"
+kratce = "Havlíček Borovský"
+zivot = "1821–1856"
+umrti = 1856
+
+[tyl]
+jmeno = "Josef Kajetán Tyl"
+zivot = "1808–1856"
+umrti = 1856
+
+[neruda]
+jmeno = "Jan Neruda"
+zivot = "1834–1891"
+umrti = 1891
+
+[vrchlicky]
+jmeno = "Jaroslav Vrchlický"
+zivot = "1853–1912"
+umrti = 1912
+
+[jirasek]
+jmeno = "Alois Jirásek"
+zivot = "1851–1930"
+umrti = 1930
+
+[mrstikove]
+jmeno = "Alois a Vilém Mrštíkové"
+zivot = "Alois 1861–1925, Vilém 1863–1912"
+umrti = 1925
+wiki = "Bratři Mrštíkové"
+
+[bezruc]
+jmeno = "Petr Bezruč"
+zivot = "1867–1958"
+umrti = 1958
+
+[dyk]
+jmeno = "Viktor Dyk"
+zivot = "1877–1931"
+umrti = 1931
+
+[sramek]
+jmeno = "Fráňa Šrámek"
+zivot = "1877–1952"
+umrti = 1952
+
+[hasek]
+jmeno = "Jaroslav Hašek"
+zivot = "1883–1923"
+umrti = 1923
+
+[capek]
+jmeno = "Karel Čapek"
+zivot = "1890–1938"
+umrti = 1938
+
+[wolker]
+jmeno = "Jiří Wolker"
+zivot = "1900–1924"
+umrti = 1924
+
+[nezval]
+jmeno = "Vítězslav Nezval"
+zivot = "1900–1958"
+umrti = 1958
+
+[olbracht]
+jmeno = "Ivan Olbracht"
+zivot = "1882–1952"
+umrti = 1952
+
+[vancura]
+jmeno = "Vladislav Vančura"
+zivot = "1891–1942"
+umrti = 1942
+
+[polacek]
+jmeno = "Karel Poláček"
+zivot = "1892–1945"
+umrti = 1945
+
+[havlicek-jaroslav]
+jmeno = "Jaroslav Havlíček"
+zivot = "1896–1943"
+umrti = 1943
+wiki = "Jaroslav Havlíček (spisovatel)"
+
+[jirotka]
+jmeno = "Zdeněk Jirotka"
+zivot = "1911–2003"
+umrti = 2003
+
+[otcenasek]
+jmeno = "Jan Otčenášek"
+zivot = "1924–1979"
+umrti = 1979
+
+[lustig]
+jmeno = "Arnošt Lustig"
+zivot = "1926–2011"
+umrti = 2011
+
+[fuks]
+jmeno = "Ladislav Fuks"
+zivot = "1923–1994"
+umrti = 1994
+
+[skvorecky]
+jmeno = "Josef Škvorecký"
+zivot = "1924–2012"
+umrti = 2012
+
+[hrabal]
+jmeno = "Bohumil Hrabal"
+zivot = "1914–1997"
+umrti = 1997
+
+[pavel]
+jmeno = "Ota Pavel"
+zivot = "1930–1973"
+umrti = 1973
+
+[kundera]
+jmeno = "Milan Kundera"
+zivot = "1929–2023"
+umrti = 2023
+
+[havel]
+jmeno = "Václav Havel"
+zivot = "1936–2011"
+umrti = 2011
+
+[hrubin]
+jmeno = "František Hrubín"
+zivot = "1910–1971"
+umrti = 1971
+
+[seifert]
+jmeno = "Jaroslav Seifert"
+zivot = "1901–1986"
+umrti = 1986
+
+[werich]
+jmeno = "Jan Werich"
+zivot = "1905–1980"
+umrti = 1980
+
+[john]
+jmeno = "Radek John"
+zivot = "nar. 1954"
+umrti = 9999
+wiki = "Radek John"
+
+[viewegh]
+jmeno = "Michal Viewegh"
+zivot = "nar. 1962"
+umrti = 9999
+
+# ---------- Doplněno 28. 11. 2026 (nová díla podle seznamů četby) ----------
+
+[anonym-bible]
+jmeno = "Mnoho autorů (židovská a křesťanská tradice)"
+kratce = "mnoho autorů"
+zivot = "vznikala asi od 10. století př. n. l. do 2. století n. l."
+umrti = 150
+wiki = "Bible"
+
+[shaw]
+jmeno = "George Bernard Shaw"
+zivot = "1856–1950"
+umrti = 1950
+wiki = "George Bernard Shaw"
+
+[goldoni]
+jmeno = "Carlo Goldoni"
+zivot = "1707–1793"
+umrti = 1793
+wiki = "Carlo Goldoni"
+
+[tolkien]
+jmeno = "J. R. R. Tolkien"
+zivot = "1892–1973"
+umrti = 1973
+wiki = "John Ronald Reuel Tolkien"
+
+[frankova]
+jmeno = "Anne Franková"
+zivot = "1929–1945"
+umrti = 1945
+wiki = "Anne Franková"
+
+[moravia]
+jmeno = "Alberto Moravia"
+zivot = "1907–1990"
+umrti = 1990
+wiki = "Alberto Moravia"
+
+[nabokov]
+jmeno = "Vladimir Nabokov"
+zivot = "1899–1977"
+umrti = 1977
+wiki = "Vladimir Nabokov"
+
+[eco]
+jmeno = "Umberto Eco"
+zivot = "1932–2016"
+umrti = 2016
+wiki = "Umberto Eco"
+
+[christiane-f]
+jmeno = "Christiane F., Kai Hermann a Horst Rieck"
+kratce = "Christiane F."
+zivot = "nar. 1962"
+umrti = 9999
+wiki = "Christiane F."
+
+[coelho]
+jmeno = "Paulo Coelho"
+zivot = "nar. 1947"
+umrti = 9999
+wiki = "Paulo Coelho"
+
+[arbes]
+jmeno = "Jakub Arbes"
+zivot = "1840–1914"
+umrti = 1914
+wiki = "Jakub Arbes"
+
+[cech]
+jmeno = "Svatopluk Čech"
+zivot = "1846–1908"
+umrti = 1908
+wiki = "Svatopluk Čech"
+
+[kaplicky]
+jmeno = "Václav Kaplický"
+zivot = "1895–1982"
+umrti = 1982
+wiki = "Václav Kaplický"
+
+[hrabe]
+jmeno = "Václav Hrabě"
+zivot = "1940–1965"
+umrti = 1965
+wiki = "Václav Hrabě"
+
+[kryl]
+jmeno = "Karel Kryl"
+zivot = "1944–1994"
+umrti = 1994
+wiki = "Karel Kryl"
+
+[sverak-smoljak]
+jmeno = "Ladislav Smoljak a Zdeněk Svěrák"
+kratce = "Smoljak a Svěrák"
+zivot = "Smoljak 1931–2010, Svěrák nar. 1936"
+umrti = 9999
+wiki = "Divadlo Járy Cimrmana"
+
+[douskova]
+jmeno = "Irena Dousková"
+zivot = "nar. 1964"
+umrti = 9999
+wiki = "Irena Dousková"
+
+[legatova]
+jmeno = "Květa Legátová"
+zivot = "1919–2012"
+umrti = 2012
+wiki = "Květa Legátová"
+
+[mornstajnova]
+jmeno = "Alena Mornštajnová"
+zivot = "nar. 1963"
+umrti = 9999
+wiki = "Alena Mornštajnová"

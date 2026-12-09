@@ -1,0 +1,69 @@
+# Nastavení generátoru maturitních rozborů.
+
+[cesty]
+kanon = "kanon"
+data = "data"
+vystup = "vystup"
+# Hotové české překlady Volf Editions (zdroj citací u světové literatury).
+preklady = "../2.5-preklad/vystup/cs/knihy"
+epubcheck = "../4-formatovani-knihy/nastroje/epubcheck-5.4.0/epubcheck.jar"
+slovnik = "../2.5-preklad/slovniky/cs_CZ"
+font = "../3-obalka/assets/fonts/EBGaramond.ttf"
+logo = "../3-obalka/brand/logo-mark.png"
+
+# Writer je Gemini. Flex = poloviční cena, odpověď může trvat minuty.
+[modely.writer]
+model = "gemini-3.8-flash"
+thinking = "medium"
+temperature = 0.6
+max_output_tokens = 32000
+
+# Volitelná redakční kontrola (--kontrola): levná, vrací opravy „najdi → nahraď“.
+[modely.kontrola]
+model = "gemini-3.8-flash"
+thinking = "low"
+temperature = 0.1
+max_output_tokens = 12000
+
+[beh]
+sluzba = "flex"
+sleva_flex = 0.5
+soubezne = 8
+pokusu_o_volani = 5
+# Text díla delší než tolik znaků se writerovi pošle jen zčásti (začátek), aby vstup nebyl drahý.
+max_znaku_textu = 800000
+
+# USD za 1 milion tokenů běžné ceny (ceník 11/2026, stejně jako ../2.5-preklad/config.toml).
+[ceny."gemini-3.8-flash"]
+vstup = 0.75
+vystup = 3.75
+zmena = { od = "2027-01-01", vstup = 1.50, vystup = 7.50 }
+
+[ceny."gemini-4-argon"]
+vstup = 2.00
+vystup = 10.00
+zmena = { od = "2026-12-01", vstup = 4.00, vystup = 20.00 }
+
+# Cílový počet slov. Kontrola hlásí text kratší než 70 % cíle.
+[delky]
+# Počítáno jako slova bez interpunkce a čísel jednotlivě (kontroly.slova). Kontrola hlásí méně než 70 % cíle.
+uvod = 250
+slovnik = 500
+kontext = 220
+smer = 200
+autor = 180
+zanr = 100
+rozbor = 820
+
+[obalka]
+sirka = 1600
+vyska = 2400
+kvalita = 92
+
+[vydavatel]
+nazev = "Volf Editions"
+# Autor rozboru: na obálce, v dc:creator a v tiráži. Musí odpovídat hlavnímu autorovi v Apple Books
+# (ticket „Incorrect Authors“, když obálka ukazovala jen autora díla).
+autor_rozboru = "Jiří Volf"
+web = "volfeditions.cz"
+rok = 2026

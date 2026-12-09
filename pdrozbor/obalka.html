@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<style>
+  /* Obálka edice Maturitní rozbor: písmo, palety a logo obálek Volf Editions (../3-obalka), navíc pás edice nahoře,
+     společná kresba (sešit, zvýrazňovač, káva) a řádek s obsahem rozboru. */
+  @font-face { font-family: "Obalka"; src: url("$font"); font-weight: 400 800; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: ${width}px; height: ${height}px; overflow: hidden; background: $paper; }
+  .page { position: relative; width: 100%; height: 100%; color: $ink; font-family: "Obalka", serif; }
+  .zone { position: absolute; left: 9%; right: 9%; display: flex; justify-content: center; text-align: center; overflow: hidden; }
+  .band { position: absolute; left: 0; right: 0; top: 0; height: 17%; background: $accent; color: $paper;
+          display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.5em; }
+  .band-zone { width: 90%; display: flex; justify-content: center; overflow: hidden; }
+  .edice { font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; line-height: 1; white-space: nowrap;
+           padding-left: 0.1em; }
+  .ucel { font-size: ${ucel_size}px; font-weight: 500; letter-spacing: 0.04em; line-height: 1; opacity: 0.92; }
+  /* Název díla, pod ním autor díla; autor rozboru (Jiří Volf) dole, aby obálka odpovídala metadatům Apple Books. */
+  .title-zone { top: 20%; height: 15.5%; align-items: center; }
+  .title { font-weight: 600; line-height: 1.08; text-wrap: balance; }
+  .author-zone { top: 35.8%; height: 5%; align-items: center; }
+  .author { font-style: italic; font-weight: 500; line-height: 1.12; color: $accent; text-wrap: balance; }
+  .rule { position: absolute; left: 50%; top: 43%; width: 12%; height: ${rule}px; background: $accent; transform: translateX(-50%); }
+  .middle { position: absolute; left: 0; right: 0; top: 45.5%; height: 33.5%; display: flex; align-items: center; justify-content: center; }
+  .art { width: ${art_width}px; height: ${art_height}px; color: $ink; }
+  .art svg, .art img { width: 100%; height: 100%; display: block; object-fit: contain; }
+  .rozbor-zone { top: 80%; height: 5%; align-items: center; }
+  .rozbor-autor { letter-spacing: 0.1em; text-transform: uppercase; font-weight: 500; line-height: 1; white-space: nowrap; }
+  .obsah-zone { top: 85.5%; height: 4.5%; align-items: center; }
+  .obsah { font-size: ${obsah_size}px; color: $accent; font-weight: 600; letter-spacing: 0.06em; white-space: nowrap; }
+  .logo { position: absolute; left: 50%; bottom: 2.4%; height: 3.6%; transform: translateX(-50%); }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="band">
+    <div class="band-zone"><div class="edice">Maturitní rozbor</div></div>
+    <div class="ucel">Rozbor díla k ústní maturitní zkoušce</div>
+  </div>
+  <div class="zone title-zone"><h1 class="title">$title</h1></div>
+  <div class="zone author-zone"><div class="author">$author</div></div>
+  <div class="rule"></div>
+  <div class="middle">$art_block</div>
+  <div class="zone rozbor-zone"><div class="rozbor-autor">$rozbor_autor</div></div>
+  <div class="zone obsah-zone"><div class="obsah">Kontext · Kompozice · Jazyk · Interpretace · Tahák</div></div>
+  <img class="logo" src="$logo" alt="">
+</div>
+<script>
+  document.fonts.ready.then(() => {
+    const fit = (selector, zoneSelector, start, min) => {
+      const element = document.querySelector(selector);
+      const zone = document.querySelector(zoneSelector);
+      const fits = () => zone.scrollHeight <= zone.clientHeight && zone.scrollWidth <= zone.clientWidth
+        && element.scrollWidth <= zone.clientWidth;
+      let size = start;
+      element.style.fontSize = size + "px";
+      while (!fits() && size > min) { size -= 2; element.style.fontSize = size + "px"; }
+      return fits();
+    };
+    fit(".edice", ".band-zone", $edice_size, $edice_min);
+    fit(".obsah", ".obsah-zone", $obsah_size, 20);
+    const t = fit(".title", ".title-zone", $title_size, $title_min);
+    const a = fit(".author", ".author-zone", $author_size, $author_min);
+    fit(".rozbor-autor", ".rozbor-zone", $rozbor_size, 20);
+    window.coverFits = t && a;
+    window.coverReady = true;
+  });
+</script>
+</body>
+</html>

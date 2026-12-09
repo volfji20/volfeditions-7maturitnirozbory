@@ -1,0 +1,135 @@
+# Historický a společenský kontext. Jeden modul platí pro všechna díla, která vznikla v daném prostoru a čase.
+# Dílo patří ke kontextu podle doby vzniku (výjimky jsou u díla vysvětlené komentářem).
+# rozsah: co modul pokrývá, generátor se toho drží a nepřesahuje do sousedních kontextů.
+
+[starovek-orient]
+wiki = ["Starověký Orient", "Mezopotámie"]
+nazev = "Starověký Orient"
+obdobi = "asi 3500–500 př. n. l."
+rozsah = "Mezopotámie (Sumer, Akkad, Babylonie, Asýrie), Egypt, starověký Izrael; vznik písma, městské státy, náboženství a mýty, první zákoníky."
+
+[antika]
+wiki = ["Starověké Řecko", "Starověký Řím"]
+nazev = "Antické Řecko a Řím"
+obdobi = "asi 800 př. n. l. – 476 n. l."
+rozsah = "Archaické a klasické Řecko, městské státy, athénská demokracie, řecké divadlo jako součást slavností, helénismus, římská republika a císařství, mytologie, filozofie, pád západořímské říše."
+
+[stredovek-evropa]
+wiki = ["Středověk"]
+nazev = "Evropský středověk"
+obdobi = "5.–15. století"
+rozsah = "Feudalismus, role církve a papežství, křížové výpravy, rytířství, vznik univerzit, městské státy v Itálii, latina a národní jazyky, mor ve 14. století; stručně i české země (Přemyslovci, Karel IV., husitství)."
+
+[renesance]
+wiki = ["Renesance", "Reformace"]
+nazev = "Evropa v době renesance a reformace"
+obdobi = "14.–začátek 17. století"
+rozsah = "Italská města, humanismus, objevné plavby, knihtisk, reformace a protireformace, alžbětinská Anglie, Španělsko zlatého věku, renesance v českých zemích (Rudolf II.)."
+
+[baroko-17]
+wiki = ["Třicetiletá válka", "Baroko"]
+nazev = "Evropa a české země v 17. století"
+obdobi = "1600–1700"
+rozsah = "Stavovské povstání a Bílá hora (1620), třicetiletá válka, rekatolizace a exil nekatolíků, absolutismus, baroko v umění a myšlení."
+
+[osvicenstvi]
+wiki = ["Osvícenství", "Absolutismus"]
+nazev = "Evropa v době absolutismu a osvícenství"
+obdobi = "druhá polovina 17. a 18. století"
+rozsah = "Absolutní monarchie (Ludvík XIV.), vědecká revoluce, racionalismus a empirismus, osvícenští filozofové a Encyklopedie, kolonie a obchod, americká revoluce, cesta k Velké francouzské revoluci."
+
+[evropa-1789-1848]
+wiki = ["Velká francouzská revoluce", "Napoleonské války"]
+nazev = "Evropa a Amerika 1789–1848: revoluce a restaurace"
+obdobi = "1789–1848"
+rozsah = "Velká francouzská revoluce, napoleonské války, Vídeňský kongres a Metternichova restaurace, průmyslová revoluce v Anglii, nástup měšťanstva, národní hnutí, USA v první polovině 19. století, revoluce 1830 a 1848."
+
+[rusko-19]
+wiki = ["Ruské impérium"]
+nazev = "Rusko v 19. století"
+obdobi = "1801–1905"
+rozsah = "Carské samoděržaví, děkabristé (1825), nevolnictví a jeho zrušení (1861), inteligence, nihilisté a narodnici, Petrohrad a Moskva, šlechta a statky, cenzura, cesta k revoluci 1905."
+
+[cechy-obrozeni]
+wiki = ["Národní obrození"]
+nazev = "České země v době národního obrození"
+obdobi = "1780–1848"
+rozsah = "Josefínské reformy, germanizace, obrozenci a jejich generace, spisovná čeština, divadlo, Matice česká, Národní muzeum, Praha v předbřeznové době, revoluce 1848 v Čechách."
+
+[cechy-1848-1900]
+wiki = ["Bachův absolutismus", "Rakousko-uherské vyrovnání"]
+nazev = "České země v letech 1848–1900"
+obdobi = "1848–1900"
+rozsah = "Bachův absolutismus, obnovení ústavnosti (1860), rakousko-uherské vyrovnání (1867), staročeši a mladočeši, Národní divadlo, rozvoj průmyslu a měst, spolky a Sokol, spory o Rukopisy, česká univerzita (1882)."
+
+[evropa-1848-1914]
+wiki = ["Průmyslová revoluce", "Belle époque"]
+nazev = "Evropa a Amerika 1848–1914"
+obdobi = "1848–1914"
+rozsah = "Druhá průmyslová revoluce, buržoazie a dělnictvo, sjednocení Itálie a Německa, Druhé císařství a Pařížská komuna, viktoriánská Anglie, kolonialismus, vědecký pokrok (Darwin, pozitivismus), USA po občanské válce, belle époque a fin de siècle."
+
+[cechy-1890-1918]
+wiki = ["Rakousko-Uhersko", "Vznik Československa"]
+nazev = "České země na přelomu 19. a 20. století a za první světové války"
+obdobi = "1890–1918"
+rozsah = "Rakousko-Uhersko na přelomu století, Praha jako město Čechů, Němců a Židů, sociální otázka, Masarykův realismus, secese, válečné Rakousko, odboj a vznik Československa."
+
+[prvni-svetova]
+wiki = ["První světová válka"]
+nazev = "První světová válka"
+obdobi = "1914–1918"
+rozsah = "Příčiny války, fronty a zákopová válka, nové zbraně, válečná propaganda, život v zázemí, Rakousko-Uhersko ve válce, čeští vojáci a legie, rozpad říší, mírové smlouvy."
+
+[evropa-1918-1939]
+wiki = ["Meziválečné období"]
+nazev = "Evropa mezi světovými válkami"
+obdobi = "1918–1939"
+rozsah = "Poválečný řád, hospodářská krize, nástup totalitních režimů (fašismus, nacismus, stalinismus), občanská válka ve Španělsku, technika a masová kultura, cesta k válce."
+
+[usa-1918-1945]
+wiki = ["Velká hospodářská krize", "Bouřlivá dvacátá léta"]
+nazev = "Spojené státy mezi světovými válkami"
+obdobi = "1918–1945"
+rozsah = "Bouřlivá dvacátá léta (jazz age), prohibice, americký sen, krach na burze 1929, Velká hospodářská krize, Dust Bowl a migrace, New Deal."
+
+[cechy-1918-1938]
+wiki = ["První republika"]
+nazev = "První republika"
+obdobi = "1918–1938"
+rozsah = "Vznik Československa, T. G. Masaryk, národnostní složení, hospodářský rozkvět a krize, pražská kultura a avantgarda, nástup nacismu v sousedství, Mnichov 1938."
+
+[sssr]
+wiki = ["Stalinismus", "Říjnová revoluce"]
+nazev = "Sovětský svaz 1917–1953"
+obdobi = "1917–1953"
+rozsah = "Říjnová revoluce, občanská válka, Lenin, NEP, nástup Stalina, kolektivizace a hladomor, velký teror a gulag, cenzura a socialistický realismus, válka a poválečný stalinismus."
+
+[druha-svetova]
+wiki = ["Druhá světová válka", "Protektorát Čechy a Morava", "Holokaust"]
+nazev = "Druhá světová válka, protektorát a holocaust"
+obdobi = "1939–1945"
+rozsah = "Průběh války, Protektorát Čechy a Morava, heydrichiáda, odboj, holocaust a Terezín, koncentrační a vyhlazovací tábory, Pražské povstání a osvobození."
+
+[svet-po-1945]
+wiki = ["Studená válka"]
+nazev = "Západní svět po roce 1945"
+obdobi = "1945–1990"
+rozsah = "Studená válka a jaderná hrozba, poválečná Amerika a konzum, hnutí za občanská práva, válka ve Vietnamu, kontrakultura a rok 1968, dekolonizace, Latinská Amerika."
+
+[cs-1945-1968]
+wiki = ["Únor 1948", "Pražské jaro"]
+nazev = "Československo 1945–1968"
+obdobi = "1945–1968"
+rozsah = "Poválečná obnova a odsun Němců, únor 1948, padesátá léta a politické procesy, socialistický realismus, uvolnění šedesátých let, Pražské jaro."
+
+[cs-1968-1989]
+wiki = ["Normalizace", "Charta 77"]
+nazev = "Normalizace"
+obdobi = "1968–1989"
+rozsah = "Okupace v srpnu 1968, normalizace a prověrky, zakázaní autoři, samizdat a exil, Charta 77, oficiální a neoficiální kultura, sametová revoluce."
+
+[cs-po-1989]
+wiki = ["Sametová revoluce"]
+nazev = "Česká republika po roce 1989"
+obdobi = "od 1989"
+rozsah = "Sametová revoluce, transformace a privatizace, rozdělení Československa (1993), vstup do NATO a EU, svoboda tisku a knižní trh, vyrovnávání s minulostí."

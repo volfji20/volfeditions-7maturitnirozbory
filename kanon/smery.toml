@@ -1,0 +1,198 @@
+# Literární směry, období a proudy. Jeden modul platí pro všechna díla daného směru.
+# epocha: barva obálky a pořadí v katalogu (starovek, stredovek, novovek, 19, 20a, 20b).
+# rozsah: co modul pokrývá a jaké autory a díla má zmínit jako představitele.
+
+[orient-lit]
+wiki = ["Starověká literatura"]
+nazev = "Literatura starověkého Orientu"
+epocha = "starovek"
+rozsah = "Sumerská a babylonská (Epos o Gilgamešovi), egyptská, hebrejská (Bible, Starý zákon), indická (Védy, Mahábhárata, Rámájana), čínská (Kniha písní, Konfucius). Ústní tradice, mýty, náboženská funkce."
+
+[antika-lit]
+wiki = ["Starověká řecká literatura", "Římská literatura"]
+nazev = "Antická literatura"
+epocha = "starovek"
+rozsah = "Řecká: Homér, Hésiodos, lyrika (Sapfó, Anakreón), drama (Aischylos, Sofoklés, Eurípidés, Aristofanés), Ezop, historici a filozofové. Římská: Vergilius, Horatius, Ovidius, Plautus, Seneca. Divadlo, chór, Aristotelova Poetika, jednota místa, času a děje."
+
+[stredoveka-lit]
+wiki = ["Středověká literatura"]
+nazev = "Středověká literatura"
+epocha = "stredovek"
+rozsah = "Duchovní a světská literatura, hrdinské eposy (Píseň o Rolandovi, Píseň o Nibelunzích), rytířská epika a dvorská lyrika, legendy, kroniky, Dante na přelomu středověku a renesance, Villon. Česká: staroslověnské písemnictví, Kosmas, Dalimil, Hospodine, pomiluj ny, husitská literatura."
+
+[renesance-lit]
+wiki = ["Renesanční literatura", "Humanismus a renesance v české literatuře"]
+nazev = "Renesance a humanismus"
+epocha = "novovek"
+rozsah = "Návrat k antice, člověk v centru pozornosti. Itálie (Petrarca, Boccaccio, Machiavelli), Francie (Rabelais, Villon jako předchůdce), Španělsko (Cervantes, Lope de Vega), Anglie (Shakespeare a alžbětinské divadlo Globe), české země (Veleslavín, Kralická bible, Lobkovic, Hájek)."
+
+[baroko-lit]
+wiki = ["Barokní literatura"]
+nazev = "Baroko"
+epocha = "novovek"
+rozsah = "Kontrast pozemského a duchovního, pomíjivost, alegorie, expresivní jazyk. Evropa: Calderón, Milton. Česká literatura domácí (Bridel, Balbín, kancionály) a exulantská (Komenský)."
+
+[klasicismus]
+wiki = ["Klasicismus"]
+nazev = "Klasicismus"
+epocha = "novovek"
+rozsah = "Rozum, řád a pravidla, antika jako vzor, Boileauovo Básnické umění, jednota místa, času a děje, dělení žánrů na vysoké a nízké. Francie: Corneille, Racine, Molière, La Fontaine. Komedie charakterů."
+
+[osvicenstvi-lit]
+wiki = ["Osvícenství"]
+nazev = "Osvícenská literatura"
+epocha = "novovek"
+rozsah = "Rozum, kritika církve a absolutismu, vzdělání, Encyklopedie. Francie (Voltaire, Diderot, Rousseau, Montesquieu), Anglie (Defoe, Swift, počátky románu), Německo (Lessing). Filozofická povídka, cestopisný a dobrodružný román."
+
+[preromantismus]
+wiki = ["Preromantismus", "Sturm und Drang"]
+nazev = "Preromantismus a výmarská klasika"
+epocha = "novovek"
+rozsah = "Cit proti rozumu, sentimentalismus (Rousseau, Sterne), Sturm und Drang (mladý Goethe, Schiller), gotický román, Ossianovy zpěvy; výmarská klasika (Goethe, Schiller) jako syntéza; most k romantismu."
+
+[romantismus-svet]
+wiki = ["Romantismus"]
+nazev = "Světový romantismus"
+epocha = "19"
+rozsah = "Rozpor ideálu a skutečnosti, romantický hrdina, byronismus, exotika a minulost, příroda, lidová slovesnost. Anglie (Byron, Shelley, Keats, Scott, M. Shelleyová, sestry Brontëovy), Francie (Hugo, Dumas), Německo (Novalis, Heine, bratři Grimmové), Rusko (Puškin, Lermontov), USA (Poe), Polsko (Mickiewicz)."
+
+[obrozeni-lit]
+wiki = ["Národní obrození"]
+nazev = "Literatura národního obrození"
+epocha = "19"
+rozsah = "Fáze obrození (obranná, Jungmannova, vrcholná), obnova spisovné češtiny (Dobrovský, Jungmann), Rukopisy, Kollár, Čelakovský, Klicpera, Tyl a české divadlo, Národní muzeum a Matice česká."
+
+[romantismus-cz]
+wiki = ["Romantismus", "Národní obrození"]
+nazev = "Český romantismus a literatura 30.–50. let 19. století"
+epocha = "19"
+rozsah = "Mácha a jeho přijetí, Erben a lidová slovesnost, Němcová mezi romantismem a realismem, Havlíček jako novinář a satirik, Tyl. Rozdíl mezi romantismem evropským a českým, vztah k národnímu obrození."
+
+[realismus-svet]
+wiki = ["Realismus (umění)", "Naturalismus (literatura)"]
+nazev = "Světový realismus a naturalismus"
+epocha = "19"
+rozsah = "Kritický realismus: věrné zobrazení společnosti, typizace, pozitivismus. Francie (Stendhal, Balzac, Flaubert, Maupassant), Anglie (Austenová jako předchůdkyně, Dickens, Thackeray, Hardy), USA (Twain), Skandinávie (Ibsen). Naturalismus (Zola, dědičnost a prostředí)."
+
+[ruska-lit-19]
+wiki = ["Ruská literatura"]
+nazev = "Ruská literatura 19. století"
+epocha = "19"
+rozsah = "Zlatý věk ruské literatury: Puškin a Lermontov jako zakladatelé, Gogol a kritický realismus, typ zbytečného člověka, Turgeněv, Gončarov, Dostojevskij (psychologický román), Tolstoj, Čechov (povídka a nové drama)."
+
+[cz-majovci]
+wiki = ["Májovci", "Ruchovci", "Lumírovci"]
+nazev = "Májovci, ruchovci a lumírovci"
+epocha = "19"
+rozsah = "Almanach Máj (1858), Neruda, Hálek, Světlá, Arbes; ruchovci (Čech, Krásnohorská) a lumírovci (Vrchlický, Zeyer, Sládek), spor o národní a kosmopolitní orientaci."
+
+[cz-realismus]
+wiki = ["Realismus (umění)"]
+nazev = "Český realismus"
+epocha = "19"
+rozsah = "Historická próza (Jirásek, Winter), venkovská próza (Rais, Herben, Holeček), drama (bratři Mrštíkové, Stroupežnický, Preissová), Masarykův kritický realismus, Národní divadlo."
+
+[moderna-svet]
+wiki = ["Prokletí básníci", "Symbolismus", "Dekadence"]
+nazev = "Literární moderna konce 19. století"
+epocha = "19"
+rozsah = "Prokletí básníci (Baudelaire, Verlaine, Rimbaud, Mallarmé), symbolismus, impresionismus, dekadence a estetismus (Wilde), parnasismus, umění pro umění, fin de siècle."
+
+[cz-moderna]
+wiki = ["Česká moderna", "Generace buřičů"]
+nazev = "Česká moderna a generace buřičů"
+epocha = "20a"
+rozsah = "Manifest České moderny (1895), Machar, Sova, Březina, Hlaváček, Bezruč, Dyk; generace anarchistických buřičů (Šrámek, Gellner, Toman, Neumann), secese a dekadence v českém prostředí."
+
+[avantgarda-svet]
+wiki = ["Avantgarda", "Surrealismus"]
+nazev = "Světová avantgarda"
+epocha = "20a"
+rozsah = "Apollinaire a kubismus v poezii, kaligramy, volný verš bez interpunkce; futurismus (Marinetti, Majakovskij), dadaismus, surrealismus (Breton), expresionismus."
+
+[modernismus-proza]
+wiki = ["Modernismus", "Pražská německá literatura"]
+nazev = "Experimentální próza první poloviny 20. století"
+epocha = "20a"
+rozsah = "Rozpad tradičního románu, proud vědomí, vnitřní monolog, absurdita a odcizení. Kafka a pražská německá literatura, Joyce, Proust, Virginia Woolfová, Thomas Mann."
+
+[svet-proza-1-pol-20]
+wiki = ["Ztracená generace"]
+nazev = "Světová próza první poloviny 20. století"
+epocha = "20a"
+rozsah = "Literatura o první světové válce (Remarque, Barbusse, Rolland, Hemingway), ztracená generace (Hemingway, Fitzgerald, Dos Passos, Faulkner), americká sociální próza (Steinbeck), francouzská próza (Saint-Exupéry), humanismus a antimilitarismus."
+
+[ruska-lit-20]
+wiki = ["Socialistický realismus", "Ruská literatura"]
+nazev = "Ruská a sovětská literatura 20. století"
+epocha = "20a"
+rozsah = "Stříbrný věk, literatura po revoluci, socialistický realismus jako povinná metoda, zakázaná a šuplíková literatura (Bulgakov, Pasternak), lágrová literatura (Solženicyn, Šalamov), Šolochov, exil."
+
+[antiutopie]
+wiki = ["Dystopie"]
+nazev = "Antiutopie a vědeckofantastická literatura"
+epocha = "20b"
+rozsah = "Utopie a antiutopie (dystopie), varování před totalitou a technikou. Zamjatin (My), Huxley (Konec civilizace), Orwell (Farma zvířat, 1984), Bradbury (451 stupňů Fahrenheita), Burgess, Čapek jako předchůdce."
+
+[existencialismus]
+wiki = ["Existencialismus"]
+nazev = "Existencialismus"
+epocha = "20b"
+rozsah = "Filozofie existence (Kierkegaard, Heidegger, Sartre), absurdita, svoboda a odpovědnost, odcizení. Sartre (Nevolnost), Camus (Cizinec, Mor, Mýtus o Sisyfovi), vazba na absurdní drama."
+
+[svet-proza-po-1945]
+wiki = ["Magický realismus", "Postmodernismus"]
+nazev = "Světová próza druhé poloviny 20. století"
+epocha = "20b"
+rozsah = "Válečná próza po roce 1945 (Heller, Vonnegut, Styron, Mailer), americká próza (Salinger, Kesey), britská (Golding, rozhněvaní mladí muži), magický realismus (García Márquez), postmodernismus."
+
+[beat-generation]
+wiki = ["Beat generation"]
+nazev = "Beat generation"
+epocha = "20b"
+rozsah = "Kerouac, Ginsberg, Burroughs, Ferlinghetti; spontánní próza, cesta, svoboda, jazz, drogy, buddhismus, odpor ke konzumu; vliv na hippies a Keseyho."
+
+[absurdni-drama]
+wiki = ["Absurdní drama"]
+nazev = "Absurdní drama"
+epocha = "20b"
+rozsah = "Beckett, Ionesco, Pinter, Mrožek, Havel; rozpad dialogu a děje, nemožnost komunikace, čekání, groteska, odkaz k existencialismu."
+
+[cz-mezivalecna-poezie]
+wiki = ["Poetismus", "Proletářská poezie", "Devětsil"]
+nazev = "Česká meziválečná poezie"
+epocha = "20a"
+rozsah = "Proletářská poezie (Wolker, Hora, Seifert), Devětsil a poetismus (Teige, Nezval, Seifert), surrealismus (Nezval, Halas), spirituální poezie (Deml, Zahradníček), Holan, Halas, Hrubín."
+
+[cz-mezivalecna-proza-drama]
+nazev = "Česká meziválečná próza a drama"
+epocha = "20a"
+rozsah = "Legionářská a válečná próza (Hašek), demokratický proud (Čapek, Poláček, Langer, Peroutka), sociální próza (Olbracht, Majerová), avantgardní próza (Vančura), psychologická próza (Havlíček, Weiner, Glazarová), drama (Čapek, Langer, Osvobozené divadlo)."
+
+[cz-2sv-lit]
+nazev = "Česká próza s tematikou druhé světové války"
+epocha = "20b"
+rozsah = "Odboj a protektorát (Drda, Škvorecký, Hrabal), holocaust a židovská tematika (Lustig, Fuks, Otčenášek, Weil), proměna pohledu na válku od heroismu k psychologii a grotesce."
+
+[cz-proza-1945-1989]
+wiki = ["Samizdat", "Exilová literatura"]
+nazev = "Česká próza 1945–1989: oficiální, samizdat a exil"
+epocha = "20b"
+rozsah = "Socialistický realismus v 50. letech, uvolnění 60. let (Hrabal, Kundera, Škvorecký, Vaculík, Páral, Pavel), normalizace a rozdělení literatury na oficiální, samizdatovou (Petlice, Expedice) a exilovou (Sixty-Eight Publishers v Torontu, Index v Kolíně nad Rýnem)."
+
+[cz-drama-po-1945]
+wiki = ["Divadla malých forem"]
+nazev = "České drama po roce 1945"
+epocha = "20b"
+rozsah = "Divadla malých forem (Semafor, Na zábradlí, Činoherní klub), absurdní drama (Havel, Topol), Kohout, Landovský, Smoljak a Svěrák, samizdatové a bytové divadlo za normalizace."
+
+[cz-poezie-po-1945]
+wiki = ["Skupina 42"]
+nazev = "Česká poezie po roce 1945"
+epocha = "20b"
+rozsah = "Poezie všedního dne (Skupina 42, Kolář, Kainar), Seifert a Hrubín po válce, Holan, Skácel, Mikulášek, Kryl a písňová poezie, underground (Magor Jirous)."
+
+[cz-lit-po-1989]
+nazev = "Česká literatura po roce 1989"
+epocha = "20b"
+rozsah = "Návrat zakázaných autorů, nová generace (Viewegh, Topol, Ajvaz, Hakl, Hůlová, Šabach, Tučková, Rudiš), postmodernismus, humoristická a vztahová próza, vyrovnávání s minulostí."
