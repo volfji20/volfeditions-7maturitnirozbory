@@ -3,7 +3,7 @@
 Obálka, obsah (nav.xhtml, pro starší čtečky toc.ncx a <guide>), kapitoly (každá samostatný soubor) a na konci tiráž.
 Titulní strana není, protože by opakovala obálku. Každý soubor v pořadí čtení kromě obálky a stránky Obsah má položku
 v obsahu (Apple Books jinak ukáže kapitolu bez názvu, ticket „Incomplete/Inaccurate app generated Table of Contents“).
-dc:creator je autor rozboru (Jiří Volf), stejně jako hlavní autor v metadatech Apple Books.
+dc:creator je autor rozboru ([vydavatel] autor_rozboru), stejně jako hlavní autor v metadatech Apple Books.
 Metadata přístupnosti podle EPUB Accessibility 1.1. Bez pevných velikostí písma a barev textu.
 """
 import datetime
@@ -61,6 +61,11 @@ class Info:
     zdroj_citaci: str
 
 
+def prava(info: Info) -> str:
+    """Nositel práv; když je autorem rozboru přímo vydavatel, uvede se jednou."""
+    return ", ".join(dict.fromkeys((info.autor_rozboru, info.vydavatel)))
+
+
 def stale_uuid(klic: str) -> str:
     return "urn:uuid:" + str(uuid.uuid5(uuid.NAMESPACE_URL, "volfeditions.cz/maturitni-rozbor/" + klic))
 
@@ -115,7 +120,7 @@ def make_epub(info: Info, kapitoly: list[tuple[str, str]], cover: Path, out: Pat
              f'<p>{html.escape(info.titul)}<br/>Autor rozboru: {html.escape(info.autor_rozboru)}<br/>'
              f'Rozebírané dílo: {html.escape(info.autor)}, {html.escape(info.nazev)}</p>\n'
              f'<p>{html.escape(info.zdroj_citaci)}</p>\n'
-             f'<p>© {html.escape(info.autor_rozboru)}, {html.escape(info.vydavatel)}, {info.rok}. Všechna práva vyhrazena.'
+             f'<p>© {html.escape(prava(info))}, {info.rok}. Všechna práva vyhrazena.'
              f'<br/>{html.escape(info.web)}</p>\n</section>')
     soubory["tiraz.xhtml"] = _page("Tiráž", tiraz).encode()
     manifest.append('<item id="tiraz" href="tiraz.xhtml" media-type="application/xhtml+xml"/>')
@@ -169,7 +174,7 @@ def make_epub(info: Info, kapitoly: list[tuple[str, str]], cover: Path, out: Pat
 <dc:language>{info.jazyk}</dc:language>
 <dc:publisher>{html.escape(info.vydavatel)}</dc:publisher>
 <dc:date>{info.rok}</dc:date>
-<dc:rights>© {html.escape(info.autor_rozboru)}, {html.escape(info.vydavatel)} {info.rok}</dc:rights>
+<dc:rights>© {html.escape(prava(info))} {info.rok}</dc:rights>
 <meta property="dcterms:modified">{modified}</meta>
 <meta name="cover" content="cover-image"/>
 <meta property="schema:accessMode">textual</meta>

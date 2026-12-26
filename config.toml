@@ -63,7 +63,8 @@ kvalita = 92
 [vydavatel]
 nazev = "Volf Editions"
 # Autor rozboru: na obálce, v dc:creator a v tiráži. Musí odpovídat hlavnímu autorovi v Apple Books
+# Jméno majitele tu být nemá (uživatel 25. 12. 2026).
 # (ticket „Incorrect Authors“, když obálka ukazovala jen autora díla).
-autor_rozboru = "Jiří Volf"
+autor_rozboru = "Volf Editions"
 web = "volfeditions.cz"
 rok = 2026
