@@ -2,7 +2,7 @@ from pathlib import Path
 
 import pytest
 
-from pdrozbor import kanon, kontroly, prompty, sestaveni
+from pdrozbor import kanon, kontroly, prompty, sestaveni, vydani
 from pdrozbor.config import ROOT
 
 MAJ = """## Máj (Mácha)/1
@@ -92,3 +92,12 @@ def test_ukazka_se_vlozi_pod_nadpis():
 def test_sekce():
     s = sestaveni.sekce("## A\n\na\n\n### a1\n\n## B\n\nb")
     assert [n for n, _ in s] == ["A", "B"]
+
+
+def test_popis_slibuje_ukazku_jen_kdyz_ji_kniha_ma():
+    s_ni = vydani.popis_rozboru("Máj", "Karel Hynek Mácha", {"text": "Byl pozdní večer", "kde": "1. zpěv"})
+    assert "zkoušky, ukázka se vzorovým rozborem, otázky zkoušejících a tahák." in s_ni
+    for bez in (None, {}, {"text": ""}, {"kde": "1. zpěv"}):
+        popis = vydani.popis_rozboru("Romeo, Julie a tma", "Jan Otčenášek", bez)
+        assert "ukázk" not in popis
+        assert "zkoušky, otázky zkoušejících a tahák." in popis

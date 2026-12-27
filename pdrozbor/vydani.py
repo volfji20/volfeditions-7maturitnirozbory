@@ -32,6 +32,13 @@ def zdroj_citaci(env: Prostredi, dilo: Dilo) -> str:
             "popsány a rozebrány vlastními slovy.")
 
 
+def popis_rozboru(nazev: str, autor: str, ukazka: dict | None) -> str:
+    """Popis do EPUBu a obchodu. Ukázku slibuje, jen když ji kniha má (stejná podmínka jako sestaveni.kapitoly)."""
+    s_ukazkou = "ukázka se vzorovým rozborem, " if ukazka and ukazka.get("text") else ""
+    return (f"Kompletní maturitní rozbor díla {nazev} ({autor}): literárněhistorický kontext, podrobný obsah, "
+            f"rozbor podle pracovního listu ústní zkoušky, {s_ukazkou}otázky zkoušejících a tahák.")
+
+
 def vydej(env: Prostredi, dilo: Dilo, log=print) -> dict:
     cfg = env.cfg
     autor = env.kanon.autori[dilo.autor]["jmeno"]
@@ -44,9 +51,7 @@ def vydej(env: Prostredi, dilo: Dilo, log=print) -> dict:
     info = epub.Info(
         nazev=dilo.nazev, autor=autor, titul=f"{dilo.nazev} – maturitní rozbor", jazyk="cs",
         vydavatel=v["nazev"], autor_rozboru=v["autor_rozboru"], web=v["web"], rok=v["rok"], identifikator=epub.stale_uuid(dilo.id),
-        popis=(f"Kompletní maturitní rozbor díla {dilo.nazev} ({autor}): literárněhistorický kontext, podrobný obsah, "
-               "rozbor podle pracovního listu ústní zkoušky, ukázka se vzorovým rozborem, otázky zkoušejících "
-               "a tahák."),
+        popis=popis_rozboru(dilo.nazev, autor, ukazka),
         zdroj_citaci=zdroj_citaci(env, dilo))
     out = cfg.vystup / "epub" / f"{jmeno}.epub"
     epub.make_epub(info, kapitoly, cover, out)
